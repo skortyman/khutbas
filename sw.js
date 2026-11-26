@@ -1,9 +1,11 @@
 /* Khutbas offline cache.
    Cache-first so the page opens instantly with no signal; each open also
    refreshes the cache in the background, so edits show up on the next open. */
-var CACHE = "khutbas-v4";
+var CACHE = "khutbas-v5";
 var PRECACHE = [
   "./", "./index.html",
+  "./15/", "./15/index.html", "./15/manifest.webmanifest",
+  "./15/icon-180.png", "./15/icon-512.png",
   "./52/", "./52/index.html", "./52/manifest.webmanifest",
   "./52/icon-180.png", "./52/icon-512.png",
   "./51/", "./51/index.html", "./51/manifest.webmanifest",

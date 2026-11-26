@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>15 Khutba - Gratitude: one answer to more</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Khutba 15">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#11161C">
+<script>document.documentElement.classList.add("js");</script>
+<style>
+:root {
+  --ground: #F4F6F8;
+  --surface: #FFFFFF;
+  --ink: #151C24;
+  --ink-soft: #4A5561;
+  --accent: #B07A1E;
+  --cue: #5A7D8C;
+  --rule: #DDE3E9;
+  --bar: rgba(244, 246, 248, 0.94);
+  --scale: 1;
+  --f-serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+  --f-sans: -apple-system, system-ui, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --f-arabic: system-ui, "Geeza Pro", "Al Bayan", "Baghdad", "Traditional Arabic", serif;
+  --f-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --bar-h: 3.25rem;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #11161C;
+    --surface: #182028;
+    --ink: #E8EDF2;
+    --ink-soft: #9FAEBC;
+    --accent: #E0A94A;
+    --cue: #7FA8BA;
+    --rule: #26313B;
+    --bar: rgba(17, 22, 28, 0.94);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #11161C;
+  --surface: #182028;
+  --ink: #E8EDF2;
+  --ink-soft: #9FAEBC;
+  --accent: #E0A94A;
+  --cue: #7FA8BA;
+  --rule: #26313B;
+  --bar: rgba(17, 22, 28, 0.94);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html {
+  font-size: calc(125% * var(--scale));
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--bar-h) + env(safe-area-inset-top, 0px) + 1rem);
+}
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--f-sans);
+  line-height: 1.55;
+}
+
+/* ---------- sticky bar ---------- */
+.bar {
+  position: sticky; top: 0; z-index: 10;
+  height: calc(var(--bar-h) + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+  display: flex; align-items: center; gap: 0.75rem;
+  padding-inline: max(1rem, env(safe-area-inset-left));
+  background: var(--bar);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.72rem;
+}
+.bar .where {
+  flex: 1; min-width: 0;
+  display: flex; flex-direction: column; line-height: 1.2;
+}
+.bar .where .ttl {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-family: var(--f-serif); font-size: 0.85rem;
+}
+.bar .where .ttl b {
+  font-family: var(--f-mono); font-weight: 600; font-size: 0.66rem;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent);
+}
+.bar .where .now {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font: 600 0.6rem/1.35 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cue);
+}
+.ctl { display: flex; gap: 0.35rem; }
+.ctl button {
+  font: 600 0.7rem/1 var(--f-mono);
+  letter-spacing: 0.04em;
+  min-width: 2.4rem; height: 2.2rem; padding-inline: 0.6rem;
+  border: 1px solid var(--rule); border-radius: 0.5rem;
+  background: var(--surface); color: var(--ink); cursor: pointer;
+}
+.ctl button:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+
+/* ---------- jump menu ---------- */
+.sec > summary {
+  list-style: none; cursor: pointer;
+  display: inline-flex; align-items: center;
+  font: 600 0.7rem/1 var(--f-mono); letter-spacing: 0.04em;
+  height: 2.2rem; padding-inline: 0.7rem;
+  border: 1px solid var(--accent); border-radius: 0.5rem;
+  background: var(--surface); color: var(--accent);
+}
+.sec > summary::-webkit-details-marker { display: none; }
+.sec > summary .c, .sec[open] > summary .o { display: none; }
+.sec[open] > summary .c { display: inline; }
+.sec[open] > summary { background: var(--accent); color: var(--ground); }
+.jump {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 9;
+  max-height: calc(100vh - var(--bar-h)); overflow-y: auto;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  padding-block: 0.75rem 1rem;
+  padding-inline: 1rem;
+}
+.awake .bar .now::before { content: "\25CF\00a0"; color: var(--accent); }
+.ctl .needs-js { display: none; }
+.js .ctl .needs-js { display: inline-block; }
+.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.25rem; }
+.jump a {
+  display: flex; gap: 0.75rem; align-items: baseline;
+  padding: 0.55rem 0.6rem; border-radius: 0.4rem;
+  color: var(--ink); text-decoration: none; font-size: 0.85rem;
+}
+.jump a:hover { background: var(--ground); }
+.jump a .n { font-family: var(--f-serif); color: var(--accent); width: 1.2rem; flex: none; }
+.jump li.grp a {
+  display: flex; justify-content: space-between; align-items: center;
+  font: 600 0.64rem/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--cue); padding: 0.75rem 0.6rem 0.4rem; margin-top: 0.3rem;
+  border-bottom: 1px solid var(--rule); border-radius: 0;
+}
+.jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
+.jump a.jalsa-link {
+  background: var(--ground); border: 1px dashed var(--cue);
+  font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.3rem;
+}
+
+/* ---------- page ---------- */
+main {
+  max-width: 34rem; margin-inline: auto;
+  padding-inline: max(1.25rem, env(safe-area-inset-left));
+  padding-block: 1.5rem 4rem;
+}
+.masthead { padding-block: 0.5rem 1.5rem; border-bottom: 1px solid var(--rule); margin-bottom: 1.5rem; }
+.masthead .kicker {
+  font: 600 0.62rem/1 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--cue);
+}
+.masthead h1 {
+  font-family: var(--f-serif); font-weight: 600;
+  font-size: 1.7rem; line-height: 1.2; margin: 0.5rem 0 0;
+  text-wrap: balance;
+}
+
+.masthead .updated {
+  margin-top: 0.6rem;
+  font: 600 0.6rem/1.3 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
+}
+
+/* legal maxim: a principle of the jurists, not revelation - no gold rail */
+.maxim {
+  margin-block: 1rem 1.5rem; padding: 1.1rem 1rem 1rem;
+  border-block: 1px solid var(--rule);
+  text-align: center;
+}
+.maxim .ar { text-align: center; font-size: 1.75rem; margin-bottom: 0.35rem; }
+.maxim-en {
+  font-family: var(--f-serif); font-weight: 600; font-size: 1.12rem; line-height: 1.4;
+  margin: 0; text-wrap: balance;
+}
+.maxim .cite { margin-top: 0.75rem; }
+.maxim .cite em { font-style: normal; text-transform: none; letter-spacing: 0.02em; }
+
+/* ritual label rule: unnumbered, structural */
+.ritual {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin-block: 2.5rem 1.25rem;
+  font: 600 0.62rem/1 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.ritual::before, .ritual::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+
+/* content sections: numbered argument */
+section.arg { margin-block: 2.25rem 0; }
+.arg h2 {
+  display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.5rem; align-items: baseline;
+  font-family: var(--f-serif); font-weight: 600;
+  font-size: 1.3rem; line-height: 1.25; margin: 0 0 1rem;
+  text-wrap: balance;
+}
+.arg h2.plain { grid-template-columns: 1fr; }
+.arg h2 .n { color: var(--accent); font-size: 1.45rem; }
+
+p { margin: 0 0 0.85rem; }
+ul, ol.steps { margin: 0 0 1rem; padding-left: 1.15rem; }
+li { margin-bottom: 0.4rem; }
+li > ul { margin-top: 0.4rem; margin-bottom: 0.2rem; }
+li::marker { color: var(--ink-soft); }
+strong { font-weight: 650; }
+.lead { font-weight: 600; }
+
+/* ---------- Arabic shapes ---------- */
+.passage {
+  background: var(--surface);
+  border-right: 3px solid var(--accent);
+  border-radius: 0.6rem 0 0 0.6rem;
+  padding: 1rem 1.15rem;
+  margin-block: 0.75rem 1.25rem;
+}
+.ar {
+  font-family: var(--f-arabic);
+  font-size: 1.55rem; line-height: 1.95;
+  direction: rtl; text-align: right;
+  margin: 0 0 0.6rem;
+}
+.en { color: var(--ink-soft); font-size: 0.9rem; margin: 0; }
+.en + .ar { margin-top: 1rem; }
+.cite {
+  display: block; margin-top: 0.6rem;
+  font: 600 0.62rem/1.3 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--cue);
+}
+a.cite {
+  width: fit-content;
+  text-decoration: underline dotted var(--cue); text-underline-offset: 3px;
+}
+a.cite::after { content: " \2197"; }
+a.cite:hover { color: var(--accent); }
+.cite + .ar { margin-top: 1rem; }
+.ar-inline {
+  font-family: var(--f-arabic); font-size: 1.2em;
+  direction: rtl; unicode-bidi: isolate;
+}
+.quote-en { font-weight: 650; color: var(--ink); font-size: 1rem; margin: 0; }
+
+/* ---------- cues: never spoken ---------- */
+.pause {
+  display: flex; justify-content: center; margin-block: 1.1rem;
+}
+.pause span {
+  font: 600 0.62rem/1 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--cue); border: 1.5px dotted var(--cue); border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+}
+.pause span::before { content: "\25CB\00a0\00a0"; }
+
+.transition {
+  display: flex; align-items: center; gap: 0.6rem; margin-block: 1.25rem;
+  font: 600 0.6rem/1 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cue);
+}
+.transition::before, .transition::after {
+  content: ""; flex: 1; border-top: 1.5px dotted var(--cue);
+}
+
+.emph {
+  position: relative;
+  border-left: 3px dotted var(--cue);
+  padding-left: 0.9rem; margin-block: 0.75rem 1rem;
+}
+.emph::before {
+  content: "Emphasize";
+  display: block; margin-bottom: 0.45rem;
+  font: 600 0.58rem/1 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cue);
+}
+.emph ul { margin-bottom: 0; }
+
+.jalsa {
+  margin-block: 3rem;
+  border: 2px dashed var(--cue); border-radius: 0.8rem;
+  padding: 1.5rem 1rem; text-align: center;
+  background: var(--surface);
+}
+.jalsa .big {
+  font: 700 1rem/1.2 var(--f-mono); letter-spacing: 0.2em; text-transform: uppercase; color: var(--cue);
+}
+.jalsa .small {
+  font: 600 0.6rem/1.4 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-soft); margin-top: 0.5rem;
+}
+
+/* ---------- duas ---------- */
+.duas { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 0.85rem; }
+.duas li { margin: 0; padding-left: 0.9rem; border-left: 2px solid var(--rule); }
+.duas .name { color: var(--accent); font-weight: 650; }
+
+.disclaimer { font-style: italic; color: var(--ink-soft); font-size: 0.9rem; margin-top: 2rem; }
+
+details.parking {
+  margin-top: 3rem; border: 1px solid var(--rule); border-radius: 0.6rem;
+  padding: 0.75rem 1rem; background: var(--surface); font-size: 0.85rem;
+}
+details.parking summary {
+  cursor: pointer; font: 600 0.62rem/1.4 var(--f-mono); letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--cue);
+}
+details.parking ul { margin-top: 0.75rem; }
+
+.end {
+  text-align: center; margin-top: 2.5rem;
+  font: 600 0.6rem/1 var(--f-mono); letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft);
+}
+
+@media (max-width: 30rem) {
+  html { font-size: calc(106.25% * var(--scale)); }
+  .bar .where .ttl { font-size: 0.8rem; }
+  .ar { font-size: 1.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* ---------- print fallback ---------- */
+@media print {
+  :root, :root[data-theme="dark"] {
+    --ground: #fff; --surface: #fff; --ink: #000; --ink-soft: #333;
+    --accent: #000; --cue: #555; --rule: #bbb;
+  }
+  html { font-size: 12pt; }
+  .bar, .jump, details.parking { display: none !important; }
+  main { max-width: none; padding: 0; }
+  .passage { border: 1px solid #999; border-right-width: 3px; break-inside: avoid; }
+  section.arg { break-before: auto; }
+  .arg h2, .ritual { break-after: avoid; }
+  .jalsa { break-before: page; break-inside: avoid; }
+  .duas li, .emph { break-inside: avoid; }
+}
+
+/* khutba 06: word-study glosses */
+.term { font-weight: 650; }
+.term .ar-inline { font-weight: 400; }
+.term em { font-family: var(--f-mono); font-style: normal; font-size: 0.72em; letter-spacing: 0.04em; color: var(--cue); }
+.src { margin: -0.4rem 0 1.25rem; }
+.notes { margin-top: -0.25rem; }
+
+/* additions from khutba 52: .slot (Omar fills), .srcin, a.cite.inline, table.ledger */
+.slot { font: 600 0.62rem/1.4 var(--f-mono); letter-spacing: 0.06em; color: var(--accent); }
+.srcin { display: inline-block; font: 600 0.58rem/1.3 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cue); }
+a.cite.inline { display: inline; margin: 0; }
+table.ledger { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; font-size: 0.85rem; background: var(--surface); }
+table.ledger th, table.ledger td { border: 1px solid var(--rule); padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+table.ledger thead th { font: 600 0.6rem/1.3 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cue); }
+table.ledger td { font-weight: 650; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="where">
+    <span class="ttl"><b>15 Khutba</b> - Gratitude: one answer to more</span>
+    <span class="now" id="current">First khutba &middot; Opening</span>
+  </div>
+  <div class="ctl">
+    <details class="sec" id="sec">
+      <summary><span class="o">Sections</span><span class="c">Close</span></summary>
+      <nav class="jump" aria-label="Sections">
+    <ol>
+        <li class="grp"><a href="#k1">First khutba</a></li>
+        <li><a href="#s0"><span class="n">&#9675;</span>One day of thanks</a></li>
+        <li><a href="#s1"><span class="n">1</span>Why is the opposite of thanks called kufr?</a></li>
+        <li><a href="#s2"><span class="n">2</span>If Allah doesn't need our thanks, why does He ask?</a></li>
+        <li><a href="#s3"><span class="n">3</span>Why do we keep chasing more the wrong way?</a></li>
+        <li><a href="#jalsa" class="jalsa-link">&#9675;&nbsp; Jalsa - sit 45s, resume here</a></li>
+        <li class="grp"><a href="#k2">Second khutba</a></li>
+        <li><a href="#s4"><span class="n">4</span>How do I make shukr real?</a></li>
+        <li><a href="#s5"><span class="n">5</span>So what do we do this week?</a></li>
+        <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
+      </ol>
+      </nav>
+    </details>
+    <button type="button" class="needs-js" id="smaller" aria-label="Smaller text">A&minus;</button>
+    <button type="button" class="needs-js" id="larger" aria-label="Larger text">A+</button>
+    <button type="button" class="needs-js" id="themeBtn" aria-label="Toggle light or dark">Dark</button>
+  </div>
+</header>
+
+
+<main>
+
+<div class="masthead">
+  <div class="kicker">15 Khutba &middot; Draft 1 (revised from 15.1)</div>
+  <h1>Gratitude: one answer to more</h1>
+  <div class="updated">Last updated: 2026-11-26 18:00 EST</div>
+</div>
+
+<!-- ======================= FIRST KHUTBA ======================= -->
+<div class="ritual" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَن يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَن يُضْلِلْ فَلَا هَادِيَ لَهُ وَأَشْهَدُ أَن لَّا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
+  <p class="en">All praise is due to Allah. We praise Him, we seek His help, we seek His forgiveness, and we seek refuge in Allah from the evil within ourselves and our evil deeds. Whoever Allah guides, there is none to misguide him. Whoever Allah leads astray, there is none to guide him. I testify there is no god but Allah alone, without any partners, and that Muhammad, peace and blessings be upon him, is His servant and His messenger.</p>
+  <a class="cite" href="https://sunnah.com/nasai:1404" target="_blank" rel="noopener">Khutbat al-Hajah &middot; Sunan an-Nasa&rsquo;i 1404</a>
+</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">يَٰأَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا يُصْلِحْ لَكُمْ أَعْمَالَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ وَمَن يُطِعِ اللَّهَ وَرَسُولَهُ فَقَدْ فَازَ فَوْزًا عَظِيمًا</p>
+  <p class="en">O you who have believed! Fear Allah and speak words of appropriate justice. He will correct for you your deeds and forgive you your sins. And whoever obeys Allah and His Messenger has certainly attained a great success.</p>
+  <a class="cite" href="https://quran.com/33/70-71" target="_blank" rel="noopener">Al-Ahzab 33:70-71</a>
+</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">أمَّا بعدُ، فإنَّ أصدقَ الحديثِ كتابُ اللهِ، وخيرَ الهديِ هديُ محمَّدٍ صلَّى اللهُ عليه وسلَّم، وشرَّ الأمورِ مُحدَثاتُها، وكلَّ مُحدَثةٍ بدعةٌ، وكلَّ بدعةٍ ضلالةٌ، وكلَّ ضلالةٍ في النَّارِ.</p>
+  <p class="en">To proceed: As for what follows: the truest speech is the Book of Allah, and the best guidance is the guidance of Muhammad, may Allah bless him and grant him peace. The worst of matters are those newly introduced (into the religion); every newly introduced matter is an innovation, every innovation is misguidance, and every misguidance is in the Fire.</p>
+  <a class="cite" href="https://sunnah.com/nasai:1578" target="_blank" rel="noopener">Sunan an-Nasa&rsquo;i 1578</a>
+</div>
+
+<!-- ---------- opening ---------- -->
+<section class="arg" id="s0" data-label="Opening &middot; One day of thanks">
+  <h2 class="plain"><span>One day of thanks</span></h2>
+  <ul>
+    <li>Yesterday, the whole country stopped... to give thanks.
+      <ul>
+        <li>Family around a table. A whole day set aside for gratitude.</li>
+      </ul>
+    </li>
+    <li>And this morning? Lines outside the stores before sunrise.
+      <ul>
+        <li>One day of thanks... then we line up for more.</li>
+      </ul>
+    </li>
+    <li>Allah described this pattern long before Black Friday:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">وَإِذَآ أَنْعَمْنَا عَلَى ٱلْإِنسَـٰنِ أَعْرَضَ وَنَـَٔا بِجَانِبِهِۦ ۖ وَإِذَا مَسَّهُ ٱلشَّرُّ كَانَ يَـُٔوسًا</p>
+    <p class="quote-en">&ldquo;When We grant people Our favours, they turn away, acting arrogantly. But when touched with evil, they lose all hope.&rdquo;</p>
+    <a class="cite" href="https://quran.com/17/83" target="_blank" rel="noopener">Al-Isra 17:83 &middot; tr. Khattab</a>
+  </div>
+  <ul class="notes">
+    <li>Blessed, we turn away. Hurt, we give up. Either way, Allah drops out of the picture.</li>
+    <li>Here's the thing. Wanting more isn't the problem. Allah made us that way.</li>
+    <li>And He tells us exactly how to get it:</li>
+  </ul>
+  <div class="emph">
+  <div class="passage">
+    <p class="ar" lang="ar">وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ</p>
+    <p class="quote-en">&ldquo;Remember that He promised, &lsquo;If you are thankful, I will give you more, but if you are thankless, My punishment is terrible indeed.&rsquo;&rdquo;</p>
+    <a class="cite" href="https://quran.com/14/7" target="_blank" rel="noopener">Ibrahim 14:7 &middot; tr. Abdel Haleem</a>
+  </div>
+  </div>
+  <ul class="notes">
+    <li>Two promises in one verse.
+      <ul>
+        <li>Shukr: I will give you more.</li>
+        <li>Kufr of My blessings: a severe punishment.</li>
+      </ul>
+    </li>
+    <li>We all want more. None of us wants kufr.</li>
+    <li><strong>And Allah gives one answer to both... shukr.</strong></li>
+  </ul>
+  <div class="pause"><span>Pause</span></div>
+  <ul class="notes">
+    <li><strong>But why does Allah put thanks and kufr on opposite sides of the same verse?</strong></li>
+  </ul>
+</section>
+
+<section class="arg" id="s1" data-label="1 &middot; Why is the opposite of thanks called kufr?">
+  <h2><span class="n">1</span><span>Why is the opposite of thanks called kufr?</span></h2>
+  <ul>
+    <li>In Arabic, <span class="term"><span class="ar-inline" lang="ar">كُفْر</span> <em>kufr</em></span> means to cover.
+      <ul>
+        <li>The Qur'an even calls farmers <em>kuffar</em>, because they cover the seed with soil. <a class="cite inline" href="https://quran.com/57/20" target="_blank" rel="noopener">Al-Hadid 57:20</a></li>
+      </ul>
+    </li>
+    <li>Ingratitude covers the blessing. It hides the Giver behind the gift.
+      <ul>
+        <li>&ldquo;I earned it.&rdquo; &ldquo;I got lucky.&rdquo; &ldquo;It was a good deal.&rdquo;</li>
+        <li>Shukr does the opposite. It uncovers. It points back to the One who gave.</li>
+      </ul>
+    </li>
+    <li>And Allah says there are only two roads:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">إِنَّا خَلَقْنَا ٱلْإِنسَـٰنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَـٰهُ سَمِيعًۢا بَصِيرًا</p>
+    <p class="ar" lang="ar">إِنَّا هَدَيْنَـٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا</p>
+    <p class="quote-en">&ldquo;We created man from a drop of mingled fluid to put him to the test; We gave him hearing and sight; We guided him to the right path, whether he was grateful or not.&rdquo;</p>
+    <a class="cite" href="https://quran.com/76/2-3" target="_blank" rel="noopener">Al-Insan 76:2-3 &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>Shakir or kafur. No third option. No neutral.</li>
+    <li>We were made to be tested... and the test is what we do with what we're given.</li>
+    <li>Covering is easy, because there's so much to cover:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ</p>
+    <p class="quote-en">&ldquo;If you tried to count God's blessings, you could never take them all in: He is truly most forgiving and most merciful.&rdquo;</p>
+    <a class="cite" href="https://quran.com/16/18" target="_blank" rel="noopener">An-Nahl 16:18 &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>Look at how the verse ends. Forgiving. Merciful.
+      <ul>
+        <li>He already knows we'll fall short.</li>
+      </ul>
+    </li>
+    <li><span class="slot">[Omar: optional, a blessing you once &ldquo;covered&rdquo; with &ldquo;I earned it&rdquo;]</span></li>
+    <li><strong>But Allah doesn't need anything from us. So why does He care whether we cover His gifts?</strong></li>
+  </ul>
+</section>
+
+<section class="arg" id="s2" data-label="2 &middot; If Allah doesn't need our thanks, why does He ask?">
+  <h2><span class="n">2</span><span>If Allah doesn't need our thanks, why does He ask?</span></h2>
+  <ul>
+    <li>He answers that Himself:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">إِن تَكْفُرُوا۟ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنكُمْ ۖ وَلَا يَرْضَىٰ لِعِبَادِهِ ٱلْكُفْرَ ۖ وَإِن تَشْكُرُوا۟ يَرْضَهُ لَكُمْ</p>
+    <p class="quote-en">&ldquo;If you are ungrateful, remember God has no need of you, yet He is not pleased by ingratitude in His servants; if you are grateful, He is pleased [to see] it in you.&rdquo;</p>
+    <a class="cite" href="https://quran.com/39/7" target="_blank" rel="noopener">Az-Zumar 39:7 (opening of the verse) &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>He doesn't need it. He's pleased by it... for our sake.</li>
+  </ul>
+  <ul>
+    <li>Look at Sulayman, alayhis salam.
+      <ul>
+        <li>He asks for a queen's throne, from another land.</li>
+        <li>One with knowledge of the Book brings it... in the blink of an eye.</li>
+        <li>The greatest gift a king could get. And his first words?</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">قَالَ هَـٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ</p>
+    <p class="ar" lang="ar">وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ</p>
+    <p class="quote-en">&ldquo;This is a favour from my Lord, to test whether I am grateful or not: if anyone is grateful, it is for his own good, if anyone is ungrateful, then my Lord is self-sufficient and most generous.&rdquo;</p>
+    <a class="cite" href="https://quran.com/27/40" target="_blank" rel="noopener">An-Naml 27:40 (second half) &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>Grateful or kufr. The same two roads, from a prophet's mouth.</li>
+    <li>And the benefit comes back to us.
+      <ul>
+        <li>Allah is <span class="term">Ash-Shakur</span>: He takes a small act of thanks and repays it hugely.</li>
+        <li>Even researchers keep finding this. People who wrote down what they were grateful for each week exercised more, reported fewer physical symptoms, and felt better about their lives than people who listed their hassles. <a class="cite inline" href="https://pubmed.ncbi.nlm.nih.gov/12585811/" target="_blank" rel="noopener">Emmons &amp; McCullough, 2003</a></li>
+      </ul>
+    </li>
+    <li><strong>So if shukr brings more... why do we keep chasing more the other way?</strong></li>
+  </ul>
+</section>
+
+<section class="arg" id="s3" data-label="3 &middot; Why do we keep chasing more the wrong way?">
+  <h2><span class="n">3</span><span>Why do we keep chasing more the wrong way?</span></h2>
+  <ul>
+    <li>Because we keep looking up at the wrong people.
+      <ul>
+        <li>The neighbor's car. A friend's vacation photos. A colleague's promotion.</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ</p>
+    <p class="quote-en">&ldquo;Look at those who are below you, and do not look at those who are above you, for that is more likely to keep you from belittling the blessing of Allah.&rdquo;</p>
+    <a class="cite" href="https://sunnah.com/muslim:2963c" target="_blank" rel="noopener">Sahih Muslim 2963</a>
+  </div>
+  <ul class="notes">
+    <li>In worldly things, look at people below you, and be grateful you aren't tested like them.</li>
+    <li>In religion, flip it. Look at people above you, and want to be like them.</li>
+    <li>Happiness is wanting what you have. Success is getting what you want.</li>
+    <li>And the Prophet &#xFDFA; told us what real success is:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">قَدْ أَفْلَحَ مَنْ أَسْلَمَ وَرُزِقَ كَفَافًا وَقَنَّعَهُ اللَّهُ بِمَا آتَاهُ</p>
+    <p class="quote-en">&ldquo;Successful is the one who has accepted Islam, has been given enough, and has been made content by Allah with what He gave him.&rdquo;</p>
+    <a class="cite" href="https://sunnah.com/muslim:1054" target="_blank" rel="noopener">Sahih Muslim 1054</a>
+  </div>
+  <ul class="notes">
+    <li>Not the one with the most. The one who's content with what he has.</li>
+    <li>Contentment doesn't block more. A content heart says thank you... and thank you is what brings more.</li>
+  </ul>
+  <div class="transition"><span>Transition</span></div>
+  <ul>
+    <li>Now look at the one person who had every reason to stop.</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">قامَ النَّبيُّ صلَّى اللهُ عليه وسلَّم حتَّى تَورَّمَت قدَماه، فقيلَ له: غَفَرَ اللهُ لكَ ما تَقدَّمَ مِن ذَنبِكَ وما تَأخَّرَ، قال: أفلا أكونُ عَبدًا شَكورًا</p>
+    <p class="quote-en">The Prophet &#xFDFA; stood in prayer until his feet swelled. He was told, &ldquo;Allah has forgiven your past and future sins.&rdquo; He said: &ldquo;Should I not be a grateful servant?&rdquo;</p>
+    <a class="cite" href="https://sunnah.com/bukhari:4836" target="_blank" rel="noopener">Sahih al-Bukhari 4836 &middot; translation of the meaning</a>
+  </div>
+  <div class="emph">
+  <ul>
+    <li>Forgiven everything. Nothing left to earn. And he still stood.</li>
+    <li>Shukr isn't a feeling we have. It's what we do with what we're given.</li>
+  </ul>
+  </div>
+  <ul class="notes">
+    <li><strong>So what does a grateful servant look like... on a normal Tuesday?</strong></li>
+  </ul>
+</section>
+
+<div class="ritual" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">أَقُولُ قَوْلِي هَٰذَا وَأَسْتَغْفِرُ اللَّهَ لِي وَلَكُمْ وَلِسَائِرِ الْمُسْلِمِينَ فَاسْتَغْفِرُوهُ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</p>
+  <p class="en">I say this saying of mine, and I seek forgiveness from Allah for myself and for you, and for the rest of the Muslims. So ask Him for forgiveness. Indeed, He is the Forgiving, the Merciful.</p>
+</div>
+
+<!-- ======================= JALSA ======================= -->
+<div class="jalsa" id="jalsa" data-label="Jalsa">
+  <div class="big">&#9675;&nbsp; Jalsa &middot; 45s</div>
+  <div class="small">Sit. Second khutba begins below.</div>
+</div>
+
+<!-- ======================= SECOND KHUTBA ======================= -->
+<div class="ritual" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ رَسُولِ اللَّهِ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
+  <p class="en">In the name of Allah, and all praise is due to Allah, and may Allah's blessings and peace be upon the Messenger of Allah, peace and blessings be upon him.</p>
+</div>
+
+<section class="arg" id="s4" data-label="4 &middot; How do I make shukr real?">
+  <h2><span class="n">4</span><span>How do I make shukr real?</span></h2>
+  <ul>
+    <li>Before we sat, I said shukr does two jobs. It brings more. And it keeps us out of kufr.
+      <ul>
+        <li>And the Prophet &#xFDFA; answered with his feet.</li>
+      </ul>
+    </li>
+    <li>Ibn al-Qayyim says shukr is when Allah's blessing shows up in three places: <span class="srcin">Madarij al-Salikin 2/244</span>
+      <ol class="steps">
+        <li><strong>The heart.</strong> You see it, and you love the One who gave it. Sulayman's words: &ldquo;This is from my Lord's favor.&rdquo;</li>
+        <li><strong>The tongue.</strong> You say it. Alhamdulillah, on purpose, not on autopilot.</li>
+        <li><strong>The hands.</strong> You use it the way the Giver wants... never against Him.</li>
+      </ol>
+    </li>
+    <li>And a lot of Allah's blessings reach us through people.
+      <ul>
+        <li>Parents. A spouse. A teacher. The coworker who covered for you.</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">لَا يَشْكُرُ اللَّهَ مَنْ لَا يَشْكُرُ النَّاسَ</p>
+    <p class="quote-en">&ldquo;Whoever does not thank people does not thank Allah.&rdquo;</p>
+    <a class="cite" href="https://sunnah.com/abudawud:4811" target="_blank" rel="noopener">Sunan Abi Dawud 4811 &middot; sahih (al-Albani)</a>
+  </div>
+  <ul class="notes">
+    <li>We cry in front of Allah when we're going through something hard.
+      <ul>
+        <li>When did we last cry in front of Him because we felt blessed?</li>
+      </ul>
+    </li>
+    <li><strong>So where do we start... tonight?</strong></li>
+  </ul>
+</section>
+
+<section class="arg" id="s5" data-label="5 &middot; So what do we do this week?">
+  <h2><span class="n">5</span><span>So what do we do this week?</span></h2>
+  <ol class="steps">
+    <li><strong>After every salah, ask for help with shukr.</strong> The Prophet &#xFDFA; took Mu'adh by the hand, told him he loved him, and told him never to leave this after any prayer. Start with the next salah.</li>
+  </ol>
+  <div class="passage">
+    <p class="ar" lang="ar">اللَّهمَّ أعنِّي علَى ذِكْرِكَ وشُكْرِكَ وحُسنِ عبادتِكَ</p>
+    <p class="quote-en">&ldquo;O Allah, help me to remember You, to thank You, and to worship You well.&rdquo;</p>
+    <a class="cite" href="https://sunnah.com/abudawud:1522" target="_blank" rel="noopener">Sunan Abi Dawud 1522 &middot; sahih (al-Albani)</a>
+  </div>
+  <ol class="steps" start="2">
+    <li><strong>At dinner this weekend, ask your family three questions.</strong>
+      <ul>
+        <li>What three things are you grateful for?</li>
+        <li>Which three people are you grateful for?</li>
+        <li>Are we doing enough to show it? If not, pick three things to do.</li>
+      </ul>
+    </li>
+    <li><strong>If you shop this weekend, shop for someone else.</strong> Use the blessing the way the Giver would want.</li>
+  </ol>
+  <ul class="notes">
+    <li>Yesterday was one day of thanks. This weekend, the stores are promising more.</li>
+    <li>Allah promised more first:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ</p>
+    <p class="quote-en">&ldquo;So remember Me; I will remember you. Be thankful to Me, and never ungrateful.&rdquo;</p>
+    <a class="cite" href="https://quran.com/2/152" target="_blank" rel="noopener">Al-Baqarah 2:152 &middot; tr. Abdel Haleem</a>
+  </div>
+  <div class="emph">
+  <ul>
+    <li>Every Friday, the last words before we stand are: be thankful to Him for His blessings, and He will increase you.</li>
+    <li>This week, when I say it... listen.</li>
+  </ul>
+  </div>
+</section>
+
+<div class="ritual" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
+  <p class="ar" lang="ar">اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
+  <p class="en">O Allah, send blessings upon Muhammad as You sent blessings upon Ibrahim and upon the family of Ibrahim. Indeed, You are Praiseworthy and Glorious. O Allah, grant blessings to Muhammad and upon the family of Muhammad as You granted blessings to Ibrahim and upon the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.</p>
+  <a class="cite" href="https://sunnah.com/bukhari:3370" target="_blank" rel="noopener">Sahih al-Bukhari 3370</a>
+</div>
+
+<div class="passage">
+  <p class="ar" lang="ar">لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَىٰنَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ</p>
+  <p class="en">Allah does not require of any soul more than what it can afford. For it are its good deeds and upon it are its bad deeds. Our Lord! Do not hold us accountable if we forget or make a mistake. Our Lord! Do not burden us with that which we have no ability to bear. Pardon us, and forgive us, and have mercy upon us. You are our Master, so help us against the disbelieving people.</p>
+  <a class="cite" href="https://quran.com/2/286" target="_blank" rel="noopener">Al-Baqarah 2:286</a>
+</div>
+
+<section id="duas" data-label="Concluding duas">
+  <div class="ritual">Concluding duas</div>
+  <ul class="duas">
+    <li>Ya Allah, <span class="name">Ya Al-Hamid</span>, make our hearts overflow with gratitude so we constantly praise You for Your endless blessings, both apparent and hidden, and never belittle Your favors.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Wahhab</span>, let us see the gifts You have given us, our faith, our families, our guidance, and use them to draw closer to You and to benefit others, always remembering they come from Your generosity alone.</li>
+    <li>Ya Allah, <span class="name">Ya Ar-Razzaq</span>, help us recognize the blessing in our provision, no matter how small, and use it in service to You and to those in need, never forgetting the One who sustains us.</li>
+    <li>Ya Allah, <span class="name">Ya Ash-Shakur</span>, make us among those who give thanks in every circumstance, so our gratitude becomes a means for Your increase, Your mercy and Your reward.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Wadud</span>, let Your love inspire us to truly appreciate Your favors and the people around us, and fill our homes and our hearts with affection, gratitude and contentment.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Ghafur</span>, forgive our moments of ingratitude, and make us quick to thank You and quick to pardon others.</li>
+  </ul>
+</section>
+
+<div class="passage">
+  <p class="ar" lang="ar">عِبَادَ اللَّهِ إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَىٰ وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ وَالْبَغْيِ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ</p>
+  <a class="cite" href="https://quran.com/16/90" target="_blank" rel="noopener">An-Nahl 16:90</a>
+  <p class="ar" lang="ar">اذْكُرُوا اللَّهَ الْعَظِيمَ يَذْكُرْكُمْ وَاشْكُرُوهُ عَلَىٰ نِعَمِهِ يَزِدْكُمْ وَلَذِكْرُ اللَّهِ أَكْبَرُ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُون</p>
+  <p class="ar" lang="ar">أَقِيمُوا الصَّلَاةَ</p>
+  <p class="en">Servants of Allah! Indeed, Allah commands justice, the doing of good, and liberality to kith and kin, and He forbids all shameful deeds, and injustice and rebellion. He instructs you, so that you may remember. Remember Allah the Almighty, and He will remember you. And be thankful to Him, and He will increase you in bounty. And the remembrance of Allah is the greatest. And Allah knows all that you do. Establish the prayer.</p>
+</div>
+
+<p class="disclaimer">If there is anything that I have said that is good and you gain value from it, it is surely from Allah. If there is anything I have said that may be incorrect, it is due to my own shortcomings, for that I ask forgiveness from Allah the most merciful and from you.</p>
+
+<div class="end">End of khutba</div>
+
+<details class="parking">
+  <summary>Parking lot - not for delivery</summary>
+  <ul>
+    <li><strong>Cut from 15.1 (kept here):</strong> the word for thanks in Turkish, Urdu and Arabic; Luqman 31:20 (blessings outward and inward); An-Nisa 4:147 (&ldquo;God always rewards gratitude&rdquo;); the &ldquo;Tie Your Camel&rdquo; worksheet; the Ar-Rahman dua (overlapped with Al-Wadud).</li>
+    <li><strong>Replaced, weak:</strong> &ldquo;Be content and you will be the most grateful of people&rdquo; (Ibn Majah 4217) is graded da'if (Darussalam). Replaced with Sahih Muslim 1054.</li>
+    <li><strong>Replaced, unverified:</strong> the happierhuman.com table (16% fewer symptoms, 19% more exercise, 25% better sleep, etc.) and the benefits diagram. The percentages weren't checked against the papers. Replaced with one line from the Emmons &amp; McCullough 2003 abstract and summary.</li>
+    <li><strong>Ibn al-Qayyim's five pillars</strong> (humility, love, acknowledging, praising, not using it in disobedience): used his shorter heart / tongue / hands definition instead (Madarij 2/244). The five-pillar list is also quoted from al-Fayruzabadi.</li>
+    <li>&ldquo;Look above you in religion&rdquo; is your advice, not part of Muslim 2963 (a Tirmidhi narration says something similar; grading disputed). Kept unattributed.</li>
+    <li>Kept from your doc without a source: &ldquo;Happiness is wanting what you have; success is getting what you want&rdquo; (a popular saying).</li>
+    <li>Sources: <a href="https://www.youtube.com/watch?v=O_qIDWk-B7c" target="_blank" rel="noopener">Yasir Qadhi, Allah will give you more if you are grateful</a> &middot; <a href="https://www.youtube.com/watch?v=lozazNOAIMw" target="_blank" rel="noopener">Yasir Qadhi, Giving thanks</a> &middot; <a href="https://mosquefoundation.org/keys-to-enliven-your-salah-part-6/" target="_blank" rel="noopener">Mosque Foundation, Keys to enliven your salah 6</a> &middot; <a href="https://youtu.be/PonEwvztzec" target="_blank" rel="noopener">Hamza Yusuf, Dunya is trials</a></li>
+  </ul>
+</details>
+
+</main>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var KEY = "khutba15:";
+  function get(k) { try { return localStorage.getItem(KEY + k); } catch (e) { return null; } }
+  function set(k, v) { try { localStorage.setItem(KEY + k, v); } catch (e) {} }
+
+  /* theme */
+  var themeBtn = document.getElementById("themeBtn");
+  function isDark() {
+    var t = root.getAttribute("data-theme");
+    if (t) return t === "dark";
+    return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function paintThemeLabel() { themeBtn.textContent = isDark() ? "Light" : "Dark"; }
+  var savedTheme = get("theme");
+  if (savedTheme === "dark" || savedTheme === "light") root.setAttribute("data-theme", savedTheme);
+  paintThemeLabel();
+  themeBtn.addEventListener("click", function () {
+    var next = isDark() ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    set("theme", next);
+    paintThemeLabel();
+  });
+
+  /* text size */
+  var scale = parseFloat(get("scale"));
+  if (!(scale >= 0.8 && scale <= 1.6)) scale = 1;
+  function applyScale() { root.style.setProperty("--scale", scale.toFixed(2)); }
+  applyScale();
+  document.getElementById("smaller").addEventListener("click", function () {
+    scale = Math.max(0.8, Math.round((scale - 0.1) * 10) / 10); applyScale(); set("scale", scale);
+  });
+  document.getElementById("larger").addEventListener("click", function () {
+    scale = Math.min(1.6, Math.round((scale + 0.1) * 10) / 10); applyScale(); set("scale", scale);
+  });
+
+  /* jump menu */
+  var sec = document.getElementById("sec");
+  sec.addEventListener("click", function (e) { if (e.target.closest(".jump a")) sec.open = false; });
+  document.addEventListener("click", function (e) { if (sec.open && !sec.contains(e.target)) sec.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") sec.open = false; });
+
+  /* current-section tracking, offset by the sticky bar */
+  var current = document.getElementById("current");
+  var markers = Array.prototype.slice.call(document.querySelectorAll("[data-label]"));
+  function updateCurrent() {
+    var barH = document.querySelector(".bar").getBoundingClientRect().height;
+    var line = barH + 24;
+    var label = markers[0].getAttribute("data-label");
+    for (var i = 0; i < markers.length; i++) {
+      if (markers[i].getBoundingClientRect().top <= line) label = markers[i].getAttribute("data-label");
+      else break;
+    }
+    var tmp = document.createElement("span"); tmp.innerHTML = label;
+    if (current.textContent !== tmp.textContent) current.textContent = tmp.textContent;
+  }
+
+  /* scroll persistence: survives Safari discarding the tab */
+  var saveTimer = null;
+  window.addEventListener("scroll", function () {
+    updateCurrent();
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () { set("y", String(Math.round(window.scrollY))); }, 250);
+  }, { passive: true });
+  window.addEventListener("pagehide", function () { set("y", String(Math.round(window.scrollY))); });
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") set("y", String(Math.round(window.scrollY)));
+  });
+
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  var y = parseInt(get("y"), 10);
+  function restore() {
+    if (!location.hash && y > 0) {
+      root.style.scrollBehavior = "auto";
+      window.scrollTo(0, y);
+      root.style.scrollBehavior = "";
+    }
+    updateCurrent();
+  }
+  /* offline: cache this khutba on the device (https only) */
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(function () {});
+  }
+
+  /* keep the screen awake where iOS allows it */
+  var lock = null;
+  function wake() {
+    if (!("wakeLock" in navigator) || lock || document.visibilityState !== "visible") return;
+    navigator.wakeLock.request("screen").then(function (l) {
+      lock = l; root.classList.add("awake");
+      l.addEventListener("release", function () { lock = null; root.classList.remove("awake"); });
+    }).catch(function () {});
+  }
+  wake();
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") wake(); });
+  document.addEventListener("click", wake);
+  document.addEventListener("touchend", wake, { passive: true });
+
+  if (document.readyState === "complete") restore();
+  else window.addEventListener("load", restore);
+})();
+</script>
+</body>
+</html>
