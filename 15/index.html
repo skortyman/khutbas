@@ -151,6 +151,14 @@ body {
   border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
+.jump li.grp a, .jump a.duas-link {
+  background: var(--ground); border: 1px dashed var(--cue);
+  font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.3rem;
+  justify-content: space-between;
+}
+.jump a.duas-link { justify-content: flex-start; }
+.jump a.duas-link .n { font-family: var(--f-mono); }
 .jump a.jalsa-link {
   background: var(--ground); border: 1px dashed var(--cue);
   font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
@@ -391,7 +399,7 @@ table.ledger td { font-weight: 650; }
         <li class="grp"><a href="#k2">Second khutba</a></li>
         <li><a href="#s4"><span class="n">4</span>What does shukr look like, day to day?</a></li>
         <li><a href="#s5"><span class="n">5</span>So what do we do this week?</a></li>
-        <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
+        <li><a href="#duas" class="duas-link"><span class="n">&#10022;</span>Concluding duas</a></li>
       </ol>
       </nav>
     </details>
