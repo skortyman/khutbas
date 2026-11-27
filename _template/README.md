@@ -8,4 +8,10 @@ Copy this folder to `<NN>/` for a new khutba (NN = highest existing number + 1).
 4. Add the new paths to `PRECACHE` in `/sw.js`, bump `CACHE`, and add a row to the root `index.html`.
 5. Run `python3 tools/khutba_measure.py NN/index.html --thread "<through-line words>"`.
 
+## Look and feel (standard since khutba 15, 2026-11-27)
+
+- Ritual dividers (`First khutba · Opening/Conclusion`, `Second khutba · Opening/Conclusion`, `Concluding duas`) use `div.ritual.marker`: the same dashed box as the jalsa. Keep the `marker` class on all five.
+- In the Sections menu, the `First khutba` / `Second khutba` group entries and the `Concluding duas` entry (`a.duas-link`) use the same dashed style as the jalsa entry.
+- Content sections are a chain of question headings that tell the story on their own (khutba 15: what, why, how in general, how day to day, what this week).
+
 This folder is not precached and not linked from the index.

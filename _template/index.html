@@ -152,6 +152,14 @@ body {
   border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
+.jump li.grp a, .jump a.duas-link {
+  background: var(--ground); border: 1px dashed var(--cue);
+  font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.3rem;
+  justify-content: space-between;
+}
+.jump a.duas-link { justify-content: flex-start; }
+.jump a.duas-link .n { font-family: var(--f-mono); }
 .jump a.jalsa-link {
   background: var(--ground); border: 1px dashed var(--cue);
   font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
@@ -286,6 +294,13 @@ a.cite:hover { color: var(--accent); }
 }
 .emph ul { margin-bottom: 0; }
 
+.ritual.marker {
+  display: block; margin-block: 3rem 1.5rem;
+  border: 2px dashed var(--cue); border-radius: 0.8rem;
+  padding: 1.1rem 1rem; text-align: center; background: var(--surface);
+  font: 700 1rem/1.2 var(--f-mono); letter-spacing: 0.2em; text-transform: uppercase; color: var(--cue);
+}
+.ritual.marker::before, .ritual.marker::after { content: none; }
 .jalsa {
   margin-block: 3rem;
   border: 2px dashed var(--cue); border-radius: 0.8rem;
@@ -384,7 +399,7 @@ table.ledger td { font-weight: 650; }
         <li class="grp"><a href="#k2">Second khutba</a></li>
         <li><a href="#s3"><span class="n">3</span>QUESTION THREE?</a></li>
         <li><a href="#s4"><span class="n">4</span>So what do we do this week?</a></li>
-        <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
+        <li><a href="#duas" class="duas-link"><span class="n">&#10022;</span>Concluding duas</a></li>
       </ol>
       </nav>
     </details>
@@ -404,7 +419,7 @@ table.ledger td { font-weight: 650; }
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
-<div class="ritual" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
+<div class="ritual marker" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَن يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَن يُضْلِلْ فَلَا هَادِيَ لَهُ وَأَشْهَدُ أَن لَّا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
@@ -486,7 +501,7 @@ table.ledger td { font-weight: 650; }
   </ul>
 </section>
 
-<div class="ritual" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">أَقُولُ قَوْلِي هَٰذَا وَأَسْتَغْفِرُ اللَّهَ لِي وَلَكُمْ وَلِسَائِرِ الْمُسْلِمِينَ فَاسْتَغْفِرُوهُ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</p>
@@ -500,7 +515,7 @@ table.ledger td { font-weight: 650; }
 </div>
 
 <!-- ======================= SECOND KHUTBA ======================= -->
-<div class="ritual" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
+<div class="ritual marker" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ رَسُولِ اللَّهِ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
@@ -539,7 +554,7 @@ table.ledger td { font-weight: 650; }
   </ul>
 </section>
 
-<div class="ritual" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
@@ -555,7 +570,7 @@ table.ledger td { font-weight: 650; }
 </div>
 
 <section id="duas" data-label="Concluding duas">
-  <div class="ritual">Concluding duas</div>
+  <div class="ritual marker">Concluding duas</div>
   <ul class="duas">
     <li>Ya Allah, <span class="name">Ya NAME</span>, thematic dua (4-8 total).</li>
   </ul>
