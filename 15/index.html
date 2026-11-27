@@ -285,6 +285,13 @@ a.cite:hover { color: var(--accent); }
 }
 .emph ul { margin-bottom: 0; }
 
+.ritual.marker {
+  display: block; margin-block: 3rem 1.5rem;
+  border: 2px dashed var(--cue); border-radius: 0.8rem;
+  padding: 1.1rem 1rem; text-align: center; background: var(--surface);
+  font: 700 1rem/1.2 var(--f-mono); letter-spacing: 0.2em; text-transform: uppercase; color: var(--cue);
+}
+.ritual.marker::before, .ritual.marker::after { content: none; }
 .jalsa {
   margin-block: 3rem;
   border: 2px dashed var(--cue); border-radius: 0.8rem;
@@ -377,12 +384,12 @@ table.ledger td { font-weight: 650; }
     <ol>
         <li class="grp"><a href="#k1">First khutba</a></li>
         <li><a href="#s0"><span class="n">&#9675;</span>One day of thanks</a></li>
-        <li><a href="#s1"><span class="n">1</span>Why is the opposite of thanks called kufr?</a></li>
-        <li><a href="#s2"><span class="n">2</span>If Allah doesn't need our thanks, why does He ask?</a></li>
-        <li><a href="#s3"><span class="n">3</span>Why do we keep chasing more the wrong way?</a></li>
+        <li><a href="#s1"><span class="n">1</span>What is shukr, and what is its opposite?</a></li>
+        <li><a href="#s2"><span class="n">2</span>Why should we be grateful?</a></li>
+        <li><a href="#s3"><span class="n">3</span>How do we live a life full of shukr?</a></li>
         <li><a href="#jalsa" class="jalsa-link">&#9675;&nbsp; Jalsa - sit 45s, resume here</a></li>
         <li class="grp"><a href="#k2">Second khutba</a></li>
-        <li><a href="#s4"><span class="n">4</span>How do I make shukr real?</a></li>
+        <li><a href="#s4"><span class="n">4</span>What does shukr look like, day to day?</a></li>
         <li><a href="#s5"><span class="n">5</span>So what do we do this week?</a></li>
         <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
       </ol>
@@ -398,13 +405,13 @@ table.ledger td { font-weight: 650; }
 <main>
 
 <div class="masthead">
-  <div class="kicker">15 Khutba &middot; Draft 1 (revised from 15.1)</div>
+  <div class="kicker">15 Khutba &middot; Draft 2 (revised from 15.1)</div>
   <h1>Gratitude: one answer to more</h1>
-  <div class="updated">Last updated: 2026-11-26 18:00 EST</div>
+  <div class="updated">Last updated: 2026-11-27 12:53 EST</div>
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
-<div class="ritual" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
+<div class="ritual marker" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَن يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَن يُضْلِلْ فَلَا هَادِيَ لَهُ وَأَشْهَدُ أَن لَّا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
@@ -430,7 +437,7 @@ table.ledger td { font-weight: 650; }
   <ul>
     <li>Yesterday, the whole country stopped... to give thanks.
       <ul>
-        <li>Family around a table. A whole day set aside for gratitude.</li>
+        <li>This week I'm grateful for family visiting. For time off. For being part of a community like this one.</li>
       </ul>
     </li>
     <li>And this morning? Lines outside the stores before sunrise.
@@ -447,8 +454,17 @@ table.ledger td { font-weight: 650; }
   </div>
   <ul class="notes">
     <li>Blessed, we turn away. Hurt, we give up. Either way, Allah drops out of the picture.</li>
-    <li>Here's the thing. Wanting more isn't the problem. Allah made us that way.</li>
-    <li>And He tells us exactly how to get it:</li>
+    <li>But even the thing that hurts may be the blessing:</li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا وَهُوَ خَيْرٌ لَّكُمْ</p>
+    <p class="ar" lang="ar">وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا وَهُوَ شَرٌّ لَّكُمْ ۗ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ</p>
+    <p class="quote-en">&ldquo;You may dislike something although it is good for you, or like something although it is bad for you: God knows and you do not.&rdquo;</p>
+    <a class="cite" href="https://quran.com/2/216" target="_blank" rel="noopener">Al-Baqarah 2:216 (second half) &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>We don't always know what's good for us. Allah does.</li>
+    <li>Wanting more isn't the problem. Allah made us that way. And He tells us exactly how to get it:</li>
   </ul>
   <div class="emph">
   <div class="passage">
@@ -469,74 +485,43 @@ table.ledger td { font-weight: 650; }
   </ul>
   <div class="pause"><span>Pause</span></div>
   <ul class="notes">
-    <li><strong>But why does Allah put thanks and kufr on opposite sides of the same verse?</strong></li>
+    <li><strong>So what exactly is shukr... and what is its opposite?</strong></li>
   </ul>
 </section>
 
-<section class="arg" id="s1" data-label="1 &middot; Why is the opposite of thanks called kufr?">
-  <h2><span class="n">1</span><span>Why is the opposite of thanks called kufr?</span></h2>
+<section class="arg" id="s1" data-label="1 &middot; What is shukr, and what is its opposite?">
+  <h2><span class="n">1</span><span>What is shukr, and what is its opposite?</span></h2>
   <ul>
-    <li>In Arabic, <span class="term"><span class="ar-inline" lang="ar">كُفْر</span> <em>kufr</em></span> means to cover.
+    <li>Shukr is recognizing a blessing, and showing it back to the One who gave it.</li>
+    <li>Its opposite is <span class="term"><span class="ar-inline" lang="ar">كُفْر</span> <em>kufr</em></span>, which in Arabic means to cover.
       <ul>
         <li>The Qur'an even calls farmers <em>kuffar</em>, because they cover the seed with soil. <a class="cite inline" href="https://quran.com/57/20" target="_blank" rel="noopener">Al-Hadid 57:20</a></li>
+        <li>Ingratitude covers the blessing. It hides the Giver behind the gift: &ldquo;I earned it.&rdquo; &ldquo;I got lucky.&rdquo;</li>
       </ul>
     </li>
-    <li>Ingratitude covers the blessing. It hides the Giver behind the gift.
-      <ul>
-        <li>&ldquo;I earned it.&rdquo; &ldquo;I got lucky.&rdquo; &ldquo;It was a good deal.&rdquo;</li>
-        <li>Shukr does the opposite. It uncovers. It points back to the One who gave.</li>
-      </ul>
-    </li>
-    <li>And Allah says there are only two roads:</li>
+    <li>Three times, Allah puts the two side by side.</li>
   </ul>
+  <p class="lead">Only two roads</p>
   <div class="passage">
-    <p class="ar" lang="ar">إِنَّا خَلَقْنَا ٱلْإِنسَـٰنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَـٰهُ سَمِيعًۢا بَصِيرًا</p>
     <p class="ar" lang="ar">إِنَّا هَدَيْنَـٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا</p>
-    <p class="quote-en">&ldquo;We created man from a drop of mingled fluid to put him to the test; We gave him hearing and sight; We guided him to the right path, whether he was grateful or not.&rdquo;</p>
-    <a class="cite" href="https://quran.com/76/2-3" target="_blank" rel="noopener">Al-Insan 76:2-3 &middot; tr. Abdel Haleem</a>
+    <p class="quote-en">&ldquo;We guided him to the right path, whether he was grateful or not.&rdquo;</p>
+    <a class="cite" href="https://quran.com/76/3" target="_blank" rel="noopener">Al-Insan 76:3 &middot; tr. Abdel Haleem</a>
   </div>
   <ul class="notes">
     <li>Shakir or kafur. No third option. No neutral.</li>
-    <li>We were made to be tested... and the test is what we do with what we're given.</li>
-    <li>Covering is easy, because there's so much to cover:</li>
+  </ul>
+  <p class="lead">A command to the believers</p>
+  <ul class="notes">
+    <li>Context: Madinah, right after the qiblah turned to the Ka'bah. Allah reminds the believers of His favor: a Messenger from among them, reciting His verses, purifying them, teaching them. <a class="cite inline" href="https://quran.com/2/150-151" target="_blank" rel="noopener">2:150-151</a></li>
   </ul>
   <div class="passage">
-    <p class="ar" lang="ar">وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ</p>
-    <p class="quote-en">&ldquo;If you tried to count God's blessings, you could never take them all in: He is truly most forgiving and most merciful.&rdquo;</p>
-    <a class="cite" href="https://quran.com/16/18" target="_blank" rel="noopener">An-Nahl 16:18 &middot; tr. Abdel Haleem</a>
+    <p class="ar" lang="ar">فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ</p>
+    <p class="quote-en">&ldquo;So remember Me; I will remember you. Be thankful to Me, and never ungrateful.&rdquo;</p>
+    <a class="cite" href="https://quran.com/2/152" target="_blank" rel="noopener">Al-Baqarah 2:152 &middot; tr. Abdel Haleem</a>
   </div>
+  <p class="lead">A prophet's first words</p>
   <ul class="notes">
-    <li>Look at how the verse ends. Forgiving. Merciful.
-      <ul>
-        <li>He already knows we'll fall short.</li>
-      </ul>
-    </li>
-    <li><span class="slot">[Omar: optional, a blessing you once &ldquo;covered&rdquo; with &ldquo;I earned it&rdquo;]</span></li>
-    <li><strong>But Allah doesn't need anything from us. So why does He care whether we cover His gifts?</strong></li>
-  </ul>
-</section>
-
-<section class="arg" id="s2" data-label="2 &middot; If Allah doesn't need our thanks, why does He ask?">
-  <h2><span class="n">2</span><span>If Allah doesn't need our thanks, why does He ask?</span></h2>
-  <ul>
-    <li>He answers that Himself:</li>
-  </ul>
-  <div class="passage">
-    <p class="ar" lang="ar">إِن تَكْفُرُوا۟ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنكُمْ ۖ وَلَا يَرْضَىٰ لِعِبَادِهِ ٱلْكُفْرَ ۖ وَإِن تَشْكُرُوا۟ يَرْضَهُ لَكُمْ</p>
-    <p class="quote-en">&ldquo;If you are ungrateful, remember God has no need of you, yet He is not pleased by ingratitude in His servants; if you are grateful, He is pleased [to see] it in you.&rdquo;</p>
-    <a class="cite" href="https://quran.com/39/7" target="_blank" rel="noopener">Az-Zumar 39:7 (opening of the verse) &middot; tr. Abdel Haleem</a>
-  </div>
-  <ul class="notes">
-    <li>He doesn't need it. He's pleased by it... for our sake.</li>
-  </ul>
-  <ul>
-    <li>Look at Sulayman, alayhis salam.
-      <ul>
-        <li>He asks for a queen's throne, from another land.</li>
-        <li>One with knowledge of the Book brings it... in the blink of an eye.</li>
-        <li>The greatest gift a king could get. And his first words?</li>
-      </ul>
-    </li>
+    <li>Context: Sulayman, alayhis salam, asks for the Queen of Sheba's throne. One with knowledge of the Book brings it from another land... in the blink of an eye.</li>
   </ul>
   <div class="passage">
     <p class="ar" lang="ar">قَالَ هَـٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ</p>
@@ -545,21 +530,52 @@ table.ledger td { font-weight: 650; }
     <a class="cite" href="https://quran.com/27/40" target="_blank" rel="noopener">An-Naml 27:40 (second half) &middot; tr. Abdel Haleem</a>
   </div>
   <ul class="notes">
-    <li>Grateful or kufr. The same two roads, from a prophet's mouth.</li>
-    <li>And the benefit comes back to us.
-      <ul>
-        <li>Allah is <span class="term">Ash-Shakur</span>: He takes a small act of thanks and repays it hugely.</li>
-        <li>Even researchers keep finding this. People who wrote down what they were grateful for each week exercised more, reported fewer physical symptoms, and felt better about their lives than people who listed their hassles. <a class="cite inline" href="https://pubmed.ncbi.nlm.nih.gov/12585811/" target="_blank" rel="noopener">Emmons &amp; McCullough, 2003</a></li>
-      </ul>
-    </li>
-    <li><strong>So if shukr brings more... why do we keep chasing more the other way?</strong></li>
+    <li>The greatest gift a king could get. And he calls it a test.</li>
+    <li><strong>So shukr is the opposite of kufr. But why should we work so hard at it?</strong></li>
   </ul>
 </section>
 
-<section class="arg" id="s3" data-label="3 &middot; Why do we keep chasing more the wrong way?">
-  <h2><span class="n">3</span><span>Why do we keep chasing more the wrong way?</span></h2>
+<section class="arg" id="s2" data-label="2 &middot; Why should we be grateful?">
+  <h2><span class="n">2</span><span>Why should we be grateful?</span></h2>
+  <ol class="steps">
+    <li><strong>Because Allah commands it.</strong> We just heard it: be thankful to Me, never ungrateful.</li>
+    <li><strong>Because shukr keeps us far from kufr.</strong> Every verse we heard puts them on opposite sides.</li>
+    <li><strong>Because it earns the pleasure of Allah.</strong></li>
+  </ol>
+  <div class="passage">
+    <p class="ar" lang="ar">إِن تَكْفُرُوا۟ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنكُمْ ۖ وَلَا يَرْضَىٰ لِعِبَادِهِ ٱلْكُفْرَ ۖ وَإِن تَشْكُرُوا۟ يَرْضَهُ لَكُمْ</p>
+    <p class="quote-en">&ldquo;If you are ungrateful, remember God has no need of you, yet He is not pleased by ingratitude in His servants; if you are grateful, He is pleased [to see] it in you.&rdquo;</p>
+    <a class="cite" href="https://quran.com/39/7" target="_blank" rel="noopener">Az-Zumar 39:7 (opening of the verse) &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>He doesn't need it. He's pleased by it... for our sake.</li>
+    <li>And He is <span class="term">Ash-Shakur</span>: He takes a small act of thanks and repays it hugely.</li>
+  </ul>
+  <ol class="steps" start="4">
+    <li><strong>Because it brings more, and protects us from punishment.</strong> The two promises of 14:7.</li>
+    <li><strong>Because the benefit is ours.</strong> &ldquo;Whoever is grateful, it is for his own good.&rdquo;
+      <ul>
+        <li>Researchers keep finding this. People who wrote down what they were grateful for each week exercised more, reported fewer physical symptoms, and felt better about their lives than people who listed their hassles. <a class="cite inline" href="https://pubmed.ncbi.nlm.nih.gov/12585811/" target="_blank" rel="noopener">Emmons &amp; McCullough, 2003</a></li>
+      </ul>
+    </li>
+    <li><strong>Because there's always something to thank Him for.</strong></li>
+  </ol>
+  <div class="passage">
+    <p class="ar" lang="ar">وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ</p>
+    <p class="quote-en">&ldquo;If you tried to count God's blessings, you could never take them all in: He is truly most forgiving and most merciful.&rdquo;</p>
+    <a class="cite" href="https://quran.com/16/18" target="_blank" rel="noopener">An-Nahl 16:18 &middot; tr. Abdel Haleem</a>
+  </div>
+  <ul class="notes">
+    <li>Look at how the verse ends. Forgiving. Merciful. He already knows we'll fall short.</li>
+    <li><strong>So how do we live a life that's full of shukr?</strong></li>
+  </ul>
+</section>
+
+<section class="arg" id="s3" data-label="3 &middot; How do we live a life full of shukr?">
+  <h2><span class="n">3</span><span>How do we live a life full of shukr?</span></h2>
+  <p class="lead">Look in the right direction</p>
   <ul>
-    <li>Because we keep looking up at the wrong people.
+    <li>Most ingratitude starts with looking up at the wrong people.
       <ul>
         <li>The neighbor's car. A friend's vacation photos. A colleague's promotion.</li>
       </ul>
@@ -573,8 +589,11 @@ table.ledger td { font-weight: 650; }
   <ul class="notes">
     <li>In worldly things, look at people below you, and be grateful you aren't tested like them.</li>
     <li>In religion, flip it. Look at people above you, and want to be like them.</li>
+  </ul>
+  <p class="lead">Be content with what you have</p>
+  <ul>
     <li>Happiness is wanting what you have. Success is getting what you want.</li>
-    <li>And the Prophet &#xFDFA; told us what real success is:</li>
+    <li>The Prophet &#xFDFA; told us what real success is:</li>
   </ul>
   <div class="passage">
     <p class="ar" lang="ar">قَدْ أَفْلَحَ مَنْ أَسْلَمَ وَرُزِقَ كَفَافًا وَقَنَّعَهُ اللَّهُ بِمَا آتَاهُ</p>
@@ -582,13 +601,10 @@ table.ledger td { font-weight: 650; }
     <a class="cite" href="https://sunnah.com/muslim:1054" target="_blank" rel="noopener">Sahih Muslim 1054</a>
   </div>
   <ul class="notes">
-    <li>Not the one with the most. The one who's content with what he has.</li>
-    <li>Contentment doesn't block more. A content heart says thank you... and thank you is what brings more.</li>
+    <li>A content heart says thank you... and thank you is what brings more.</li>
+    <li>Even in what we dislike. Allah knows, and we don't.</li>
   </ul>
-  <div class="transition"><span>Transition</span></div>
-  <ul>
-    <li>Now look at the one person who had every reason to stop.</li>
-  </ul>
+  <p class="lead">Let thanks become worship</p>
   <div class="passage">
     <p class="ar" lang="ar">قامَ النَّبيُّ صلَّى اللهُ عليه وسلَّم حتَّى تَورَّمَت قدَماه، فقيلَ له: غَفَرَ اللهُ لكَ ما تَقدَّمَ مِن ذَنبِكَ وما تَأخَّرَ، قال: أفلا أكونُ عَبدًا شَكورًا</p>
     <p class="quote-en">The Prophet &#xFDFA; stood in prayer until his feet swelled. He was told, &ldquo;Allah has forgiven your past and future sins.&rdquo; He said: &ldquo;Should I not be a grateful servant?&rdquo;</p>
@@ -601,11 +617,11 @@ table.ledger td { font-weight: 650; }
   </ul>
   </div>
   <ul class="notes">
-    <li><strong>So what does a grateful servant look like... on a normal Tuesday?</strong></li>
+    <li><strong>So what does shukr look like... day to day?</strong></li>
   </ul>
 </section>
 
-<div class="ritual" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">أَقُولُ قَوْلِي هَٰذَا وَأَسْتَغْفِرُ اللَّهَ لِي وَلَكُمْ وَلِسَائِرِ الْمُسْلِمِينَ فَاسْتَغْفِرُوهُ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</p>
@@ -619,31 +635,38 @@ table.ledger td { font-weight: 650; }
 </div>
 
 <!-- ======================= SECOND KHUTBA ======================= -->
-<div class="ritual" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
+<div class="ritual marker" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ رَسُولِ اللَّهِ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
   <p class="en">In the name of Allah, and all praise is due to Allah, and may Allah's blessings and peace be upon the Messenger of Allah, peace and blessings be upon him.</p>
 </div>
 
-<section class="arg" id="s4" data-label="4 &middot; How do I make shukr real?">
-  <h2><span class="n">4</span><span>How do I make shukr real?</span></h2>
+<section class="arg" id="s4" data-label="4 &middot; What does shukr look like, day to day?">
+  <h2><span class="n">4</span><span>What does shukr look like, day to day?</span></h2>
   <ul>
-    <li>Before we sat, I said shukr does two jobs. It brings more. And it keeps us out of kufr.
+    <li>Before we sat, I said shukr is our one answer: it brings more, and it keeps us from kufr.
       <ul>
         <li>And the Prophet &#xFDFA; answered with his feet.</li>
       </ul>
     </li>
     <li>Ibn al-Qayyim says shukr is when Allah's blessing shows up in three places: <span class="srcin">Madarij al-Salikin 2/244</span>
       <ol class="steps">
-        <li><strong>The heart.</strong> You see it, and you love the One who gave it. Sulayman's words: &ldquo;This is from my Lord's favor.&rdquo;</li>
+        <li><strong>The heart.</strong> You notice the blessing, and you love the One who gave it. Sulayman's words: &ldquo;This is from my Lord's favor.&rdquo;</li>
         <li><strong>The tongue.</strong> You say it. Alhamdulillah, on purpose, not on autopilot.</li>
-        <li><strong>The hands.</strong> You use it the way the Giver wants... never against Him.</li>
+        <li><strong>The hands.</strong> You use each blessing for what it was given for.
+          <ul>
+            <li>Your health, to worship and to help others.</li>
+            <li>Your money, for your family and for charity.</li>
+            <li>Your time, for what pleases Him.</li>
+            <li>And you never use His gift to disobey Him.</li>
+          </ul>
+        </li>
       </ol>
     </li>
-    <li>And a lot of Allah's blessings reach us through people.
+    <li>A lot of Allah's blessings reach us through people.
       <ul>
-        <li>Parents. A spouse. A teacher. The coworker who covered for you.</li>
+        <li>Parents. A spouse. A teacher. The family who drove in this week. The community in this room.</li>
       </ul>
     </li>
   </ul>
@@ -658,7 +681,7 @@ table.ledger td { font-weight: 650; }
         <li>When did we last cry in front of Him because we felt blessed?</li>
       </ul>
     </li>
-    <li><strong>So where do we start... tonight?</strong></li>
+    <li><strong>So where do we start... this week?</strong></li>
   </ul>
 </section>
 
@@ -684,22 +707,16 @@ table.ledger td { font-weight: 650; }
   </ol>
   <ul class="notes">
     <li>Yesterday was one day of thanks. This weekend, the stores are promising more.</li>
-    <li>Allah promised more first:</li>
+    <li>Allah promised more first: <span class="ar-inline" lang="ar">لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ</span></li>
   </ul>
-  <div class="passage">
-    <p class="ar" lang="ar">فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ</p>
-    <p class="quote-en">&ldquo;So remember Me; I will remember you. Be thankful to Me, and never ungrateful.&rdquo;</p>
-    <a class="cite" href="https://quran.com/2/152" target="_blank" rel="noopener">Al-Baqarah 2:152 &middot; tr. Abdel Haleem</a>
-  </div>
   <div class="emph">
   <ul>
-    <li>Every Friday, the last words before we stand are: be thankful to Him for His blessings, and He will increase you.</li>
-    <li>This week, when I say it... listen.</li>
+    <li>Be thankful to Him for His blessings... and He will increase you.</li>
   </ul>
   </div>
 </section>
 
-<div class="ritual" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
@@ -715,14 +732,15 @@ table.ledger td { font-weight: 650; }
 </div>
 
 <section id="duas" data-label="Concluding duas">
-  <div class="ritual">Concluding duas</div>
+  <div class="ritual marker">Concluding duas</div>
   <ul class="duas">
-    <li>Ya Allah, <span class="name">Ya Al-Hamid</span>, make our hearts overflow with gratitude so we constantly praise You for Your endless blessings, both apparent and hidden, and never belittle Your favors.</li>
-    <li>Ya Allah, <span class="name">Ya Al-Wahhab</span>, let us see the gifts You have given us, our faith, our families, our guidance, and use them to draw closer to You and to benefit others, always remembering they come from Your generosity alone.</li>
-    <li>Ya Allah, <span class="name">Ya Ar-Razzaq</span>, help us recognize the blessing in our provision, no matter how small, and use it in service to You and to those in need, never forgetting the One who sustains us.</li>
-    <li>Ya Allah, <span class="name">Ya Ash-Shakur</span>, make us among those who give thanks in every circumstance, so our gratitude becomes a means for Your increase, Your mercy and Your reward.</li>
-    <li>Ya Allah, <span class="name">Ya Al-Wadud</span>, let Your love inspire us to truly appreciate Your favors and the people around us, and fill our homes and our hearts with affection, gratitude and contentment.</li>
-    <li>Ya Allah, <span class="name">Ya Al-Ghafur</span>, forgive our moments of ingratitude, and make us quick to thank You and quick to pardon others.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Hamid</span>, make our hearts overflow with gratitude, so we see every blessing as Your favor and never cover it with &ldquo;I earned it.&rdquo;</li>
+    <li>Ya Allah, <span class="name">Ya Ash-Shakur</span>, make us among the grateful, keep us far from kufr, and make our gratitude a means for Your increase, Your pleasure and Your reward.</li>
+    <li>Ya Allah, <span class="name">Ya Al-'Alim</span>, You know and we do not. Make us grateful in what we love and in what we dislike, trusting that what You chose for us is good.</li>
+    <li>Ya Allah, <span class="name">Ya Ar-Razzaq</span>, make us content with what You have given us, help us look at those below us in this world and those above us in faith, and use our provision in service to You and to those in need.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Wahhab</span>, let our hearts notice Your gifts, our tongues praise You for them, and our hands use them only in what pleases You.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Wadud</span>, help us thank the people You send our blessings through, and fill our homes and this community with affection, gratitude and contentment.</li>
+    <li>Ya Allah, <span class="name">Ya Al-Ghafur</span>, forgive our moments of ingratitude, and help us remember You, thank You and worship You well.</li>
   </ul>
 </section>
 
@@ -741,7 +759,8 @@ table.ledger td { font-weight: 650; }
 <details class="parking">
   <summary>Parking lot - not for delivery</summary>
   <ul>
-    <li><strong>Cut from 15.1 (kept here):</strong> the word for thanks in Turkish, Urdu and Arabic; Luqman 31:20 (blessings outward and inward); An-Nisa 4:147 (&ldquo;God always rewards gratitude&rdquo;); the &ldquo;Tie Your Camel&rdquo; worksheet; the Ar-Rahman dua (overlapped with Al-Wadud).</li>
+    <li><strong>Draft 2 notes:</strong> 2:216 is from a verse about the command to fight; the second half is widely applied as a general principle of trusting Allah's choice. Duas rewritten to follow the sections (Al-'Alim added for 2:216; Al-Ghafur now echoes the dua after salah).</li>
+    <li><strong>Cut from 15.1 (kept here):</strong> the word for thanks in Turkish, Urdu and Arabic; Luqman 31:20 (blessings outward and inward); An-Nisa 4:147 (&ldquo;God always rewards gratitude&rdquo;); the &ldquo;Tie Your Camel&rdquo; worksheet; the Ar-Rahman dua (overlapped with Al-Wadud). Draft 2: Al-Insan 76:2 removed (76:3 kept).</li>
     <li><strong>Replaced, weak:</strong> &ldquo;Be content and you will be the most grateful of people&rdquo; (Ibn Majah 4217) is graded da'if (Darussalam). Replaced with Sahih Muslim 1054.</li>
     <li><strong>Replaced, unverified:</strong> the happierhuman.com table (16% fewer symptoms, 19% more exercise, 25% better sleep, etc.) and the benefits diagram. The percentages weren't checked against the papers. Replaced with one line from the Emmons &amp; McCullough 2003 abstract and summary.</li>
     <li><strong>Ibn al-Qayyim's five pillars</strong> (humility, love, acknowledging, praising, not using it in disobedience): used his shorter heart / tongue / hands definition instead (Madarij 2/244). The five-pillar list is also quoted from al-Fayruzabadi.</li>
