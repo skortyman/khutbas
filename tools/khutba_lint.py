@@ -2,11 +2,14 @@
 """khutba_lint.py - check that every Qur'an verse and hadith in a delivery view
 gets the full design treatment.
 
-Rule (Omar, 2026-12-18): every Qur'an and hadith citation is a block with
+Rules (Omar, 2026-12-18):
+A. Every Qur'an and hadith citation is a block with
   1. the Arabic text   (p.ar, real Arabic letters, no placeholder)
   2. the English       (p.quote-en or p.en)
   3. a citation link   (a.cite, not a.cite.inline, opening in a new tab)
 inside one container: div.passage, or a card in ol.nafs.
+B. The Sections menu has no Jalsa entry, a dashed Concluding duas entry
+(a.duas-link) and the tight spacing from _template/.
 
 Usage:
   python3 tools/khutba_lint.py 53/index.html          # one khutba
@@ -158,6 +161,19 @@ def lint(path):
             if not any(c.tag == "a" and "cite" in c.cls for c in n.walk()):
                 first = next((c.all_text().strip()[:30] for c in n.walk() if c.tag == "p"), "")
                 warns.append(f"{label(n)}  passage without a citation link (ok for standard duas): {first}")
+
+    # 5. Sections menu standard (Omar, 2026-12-18): no Jalsa entry, dashed Concluding duas entry
+    nav = next((n for n in t.root.walk() if n.tag == "nav" and "jump" in n.cls), None)
+    if nav is None:
+        errors.append(f"{path}  no Sections menu (nav.jump)")
+    else:
+        for a in nav.walk():
+            if a.tag == "a" and ("jalsa-link" in a.cls or a.attrs.get("href") == "#jalsa"):
+                errors.append(f"{label(a)}  Sections menu must not list the Jalsa")
+        if not any(a.tag == "a" and "duas-link" in a.cls for a in nav.walk()):
+            errors.append(f"{path}  Sections menu: Concluding duas entry needs class duas-link")
+    if ".jump li { margin: 0; }" not in src:
+        errors.append(f"{path}  Sections menu spacing: copy the jump-menu CSS block from _template/")
 
     return errors, warns
 

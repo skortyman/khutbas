@@ -136,21 +136,30 @@ body {
 .awake .bar .now::before { content: "\25CF\00a0"; color: var(--accent); }
 .ctl .needs-js { display: none; }
 .js .ctl .needs-js { display: inline-block; }
-.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.25rem; }
+.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.05rem; }
 .jump a {
   display: flex; gap: 0.75rem; align-items: baseline;
-  padding: 0.55rem 0.6rem; border-radius: 0.4rem;
-  color: var(--ink); text-decoration: none; font-size: 0.85rem;
+  padding: 0.3rem 0.6rem; border-radius: 0.4rem;
+  color: var(--ink); text-decoration: none; font-size: 0.85rem; line-height: 1.3;
 }
+.jump li { margin: 0; }
 .jump a:hover { background: var(--ground); }
 .jump a .n { font-family: var(--f-serif); color: var(--accent); width: 1.2rem; flex: none; }
 .jump li.grp a {
   display: flex; justify-content: space-between; align-items: center;
   font: 600 0.64rem/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--cue); padding: 0.75rem 0.6rem 0.4rem; margin-top: 0.3rem;
+  color: var(--cue); padding: 0.45rem 0.6rem 0.3rem; margin-top: 0.15rem;
   border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
+.jump li.grp a, .jump a.duas-link {
+  background: var(--ground); border: 1px dashed var(--cue);
+  font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.15rem;
+  justify-content: space-between;
+}
+.jump a.duas-link { justify-content: flex-start; }
+.jump a.duas-link .n { font-family: var(--f-mono); }
 .jump a.jalsa-link {
   background: var(--ground); border: 1px dashed var(--cue);
   font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
@@ -369,10 +378,9 @@ details.parking ul { margin-top: 0.75rem; }
         <li class="grp"><a href="#k1">First khutba</a></li>
         <li><a href="#s1"><span class="n">1</span>Introduction</a></li>
         <li><a href="#s2"><span class="n">2</span>Tafseer Surah Al-Ma&rsquo;un</a></li>
-        <li><a href="#jalsa" class="jalsa-link">&#9675;&nbsp; Jalsa - sit 45s, resume here</a></li>
         <li class="grp"><a href="#k2">Second khutba</a></li>
         <li><a href="#s3"><span class="n">3</span>Conclusion</a></li>
-        <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
+        <li><a href="#duas" class="duas-link"><span class="n">&#10022;</span>Concluding duas</a></li>
       </ol>
       </nav>
     </details>
@@ -388,7 +396,7 @@ details.parking ul { margin-top: 0.75rem; }
 <div class="masthead">
   <div class="kicker">06 Khutba</div>
   <h1>Balance in Islam: Surah Al-Ma&rsquo;un</h1>
-  <div class="updated">Last updated: 2026-10-23 14:11 EDT</div>
+  <div class="updated">Last updated: 2026-12-18 13:04 EST</div>
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
@@ -418,7 +426,8 @@ details.parking ul { margin-top: 0.75rem; }
   <p class="lead">Recite 7 verses of Surah Ma&rsquo;un (#107)</p>
   <div class="passage">
     <p class="ar" lang="ar">أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ ۝١ فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ ۝٢ وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ ۝٣ فَوَيْلٌ لِّلْمُصَلِّينَ ۝٤ الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ ۝٥ الَّذِينَ هُمْ يُرَاءُونَ ۝٦ وَيَمْنَعُونَ الْمَاعُونَ ۝٧</p>
-    <a class="cite" href="https://quran.com/107/1-7" target="_blank" rel="noopener">Al-Ma&rsquo;un 107:1-7</a>
+    <p class="quote-en">&ldquo;Have you seen the one who denies the Judgment? That is the one who pushes away the orphan, and does not urge the feeding of the poor. So woe to those who pray, who are heedless of their prayer, who only want to be seen, and who withhold small kindnesses.&rdquo;</p>
+    <a class="cite" href="https://quran.com/107/1-7" target="_blank" rel="noopener">Al-Ma&rsquo;un 107:1-7 &middot; translation of the meaning</a>
   </div>
 
   <p class="lead">What is the core of religion?</p>

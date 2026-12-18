@@ -136,21 +136,30 @@ body {
 .awake .bar .now::before { content: "\25CF\00a0"; color: var(--accent); }
 .ctl .needs-js { display: none; }
 .js .ctl .needs-js { display: inline-block; }
-.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.25rem; }
+.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.05rem; }
 .jump a {
   display: flex; gap: 0.75rem; align-items: baseline;
-  padding: 0.55rem 0.6rem; border-radius: 0.4rem;
-  color: var(--ink); text-decoration: none; font-size: 0.85rem;
+  padding: 0.3rem 0.6rem; border-radius: 0.4rem;
+  color: var(--ink); text-decoration: none; font-size: 0.85rem; line-height: 1.3;
 }
+.jump li { margin: 0; }
 .jump a:hover { background: var(--ground); }
 .jump a .n { font-family: var(--f-serif); color: var(--accent); width: 1.2rem; flex: none; }
 .jump li.grp a {
   display: flex; justify-content: space-between; align-items: center;
   font: 600 0.64rem/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--cue); padding: 0.75rem 0.6rem 0.4rem; margin-top: 0.3rem;
+  color: var(--cue); padding: 0.45rem 0.6rem 0.3rem; margin-top: 0.15rem;
   border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
+.jump li.grp a, .jump a.duas-link {
+  background: var(--ground); border: 1px dashed var(--cue);
+  font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.15rem;
+  justify-content: space-between;
+}
+.jump a.duas-link { justify-content: flex-start; }
+.jump a.duas-link .n { font-family: var(--f-mono); }
 .jump a.jalsa-link {
   background: var(--ground); border: 1px dashed var(--cue);
   font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
@@ -364,11 +373,10 @@ details.parking ul { margin-top: 0.75rem; }
         <li><a href="#s1"><span class="n">1</span>Are we allowed to build with this?</a></li>
         <li><a href="#s2"><span class="n">2</span>Is this new territory for us?</a></li>
         <li><a href="#s3"><span class="n">3</span>What happens when we hold back?</a></li>
-        <li><a href="#jalsa" class="jalsa-link">&#9675;&nbsp; Jalsa - sit 45s, resume here</a></li>
         <li class="grp"><a href="#k2">Second khutba</a></li>
         <li><a href="#s4"><span class="n">4</span>Does that mean we accept it blindly?</a></li>
         <li><a href="#s5"><span class="n">5</span>So what do we do this week?</a></li>
-        <li><a href="#duas"><span class="n">&#10022;</span>Concluding duas</a></li>
+        <li><a href="#duas" class="duas-link"><span class="n">&#10022;</span>Concluding duas</a></li>
       </ol>
       </nav>
     </details>
@@ -384,7 +392,7 @@ details.parking ul { margin-top: 0.75rem; }
 <div class="masthead">
   <div class="kicker">51 Khutba</div>
   <h1>AI and the date palms</h1>
-  <div class="updated">Last updated: 2026-10-02 11:19 EDT</div>
+  <div class="updated">Last updated: 2026-12-18 13:04 EST</div>
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->

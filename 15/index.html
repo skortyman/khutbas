@@ -136,25 +136,26 @@ body {
 .awake .bar .now::before { content: "\25CF\00a0"; color: var(--accent); }
 .ctl .needs-js { display: none; }
 .js .ctl .needs-js { display: inline-block; }
-.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.25rem; }
+.jump ol { list-style: none; margin: 0 auto; padding: 0; max-width: 34rem; display: grid; gap: 0.05rem; }
 .jump a {
   display: flex; gap: 0.75rem; align-items: baseline;
-  padding: 0.55rem 0.6rem; border-radius: 0.4rem;
-  color: var(--ink); text-decoration: none; font-size: 0.85rem;
+  padding: 0.3rem 0.6rem; border-radius: 0.4rem;
+  color: var(--ink); text-decoration: none; font-size: 0.85rem; line-height: 1.3;
 }
+.jump li { margin: 0; }
 .jump a:hover { background: var(--ground); }
 .jump a .n { font-family: var(--f-serif); color: var(--accent); width: 1.2rem; flex: none; }
 .jump li.grp a {
   display: flex; justify-content: space-between; align-items: center;
   font: 600 0.64rem/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--cue); padding: 0.75rem 0.6rem 0.4rem; margin-top: 0.3rem;
+  color: var(--cue); padding: 0.45rem 0.6rem 0.3rem; margin-top: 0.15rem;
   border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .jump li.grp a::after { content: "Opening \2193"; font-size: 0.55rem; opacity: 0.8; }
 .jump li.grp a, .jump a.duas-link {
   background: var(--ground); border: 1px dashed var(--cue);
   font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em;
-  text-transform: uppercase; color: var(--cue); margin-block: 0.3rem;
+  text-transform: uppercase; color: var(--cue); margin-block: 0.15rem;
   justify-content: space-between;
 }
 .jump a.duas-link { justify-content: flex-start; }
@@ -395,7 +396,6 @@ table.ledger td { font-weight: 650; }
         <li><a href="#s1"><span class="n">1</span>What is shukr, and what is its opposite?</a></li>
         <li><a href="#s2"><span class="n">2</span>Why should we be grateful?</a></li>
         <li><a href="#s3"><span class="n">3</span>How do we live a life full of shukr?</a></li>
-        <li><a href="#jalsa" class="jalsa-link">&#9675;&nbsp; Jalsa - sit 45s, resume here</a></li>
         <li class="grp"><a href="#k2">Second khutba</a></li>
         <li><a href="#s4"><span class="n">4</span>What does shukr look like, day to day?</a></li>
         <li><a href="#s5"><span class="n">5</span>So what do we do this week?</a></li>
@@ -415,7 +415,7 @@ table.ledger td { font-weight: 650; }
 <div class="masthead">
   <div class="kicker">15 Khutba &middot; Draft 2 (revised from 15.1)</div>
   <h1>Gratitude: one answer to more</h1>
-  <div class="updated">Last updated: 2026-11-27 12:58 EST</div>
+  <div class="updated">Last updated: 2026-12-18 13:04 EST</div>
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
@@ -496,10 +496,17 @@ table.ledger td { font-weight: 650; }
     <li>Shukr is recognizing a blessing, and showing it back to the One who gave it.</li>
     <li>Its opposite is <span class="term"><span class="ar-inline" lang="ar">كُفْر</span> <em>kufr</em></span>, which in Arabic means to cover.
       <ul>
-        <li>The Qur'an even calls farmers <em>kuffar</em>, because they cover the seed with soil. <a class="cite inline" href="https://quran.com/57/20" target="_blank" rel="noopener">Al-Hadid 57:20</a></li>
-        <li>Ingratitude covers the blessing. It hides the Giver behind the gift: &ldquo;I earned it.&rdquo; &ldquo;I got lucky.&rdquo;</li>
+        <li>The Qur'an even calls farmers <em>kuffar</em>, because they cover the seed with soil.</li>
       </ul>
     </li>
+  </ul>
+  <div class="passage">
+    <p class="ar" lang="ar">كَمَثَلِ غَيْثٍ أَعْجَبَ الْكُفَّارَ نَبَاتُهُ</p>
+    <p class="quote-en">&ldquo;...like rain whose growth delights the <strong>farmers</strong> (<em>al-kuffar</em>)...&rdquo;</p>
+    <a class="cite" href="https://quran.com/57/20" target="_blank" rel="noopener">Al-Hadid 57:20 &middot; excerpt &middot; Ibn Kathir: al-kuffar here are the farmers</a>
+  </div>
+  <ul>
+    <li>Ingratitude covers the blessing. It hides the Giver behind the gift: &ldquo;I earned it.&rdquo; &ldquo;I got lucky.&rdquo;</li>
     <li>Three times, Allah puts the two side by side.</li>
   </ul>
   <p class="lead">Only two roads</p>
@@ -513,7 +520,7 @@ table.ledger td { font-weight: 650; }
   </ul>
   <p class="lead">A command to the believers</p>
   <ul class="notes">
-    <li>Context: Madinah, right after the qiblah turned to the Ka'bah. Allah reminds the believers of His favor: a Messenger from among them, reciting His verses, purifying them, teaching them. <a class="cite inline" href="https://quran.com/2/150-151" target="_blank" rel="noopener">2:150-151</a></li>
+    <li>Context: Madinah, right after the qiblah turned to the Ka'bah. Allah reminds the believers of His favor: a Messenger from among them, reciting His verses, purifying them, teaching them (Al-Baqarah 2:150-151).</li>
   </ul>
   <div class="passage">
     <p class="ar" lang="ar">فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ</p>
