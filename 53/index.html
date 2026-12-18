@@ -377,6 +377,19 @@ table.ledger { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; fo
 table.ledger th, table.ledger td { border: 1px solid var(--rule); padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
 table.ledger thead th { font: 600 0.6rem/1.3 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cue); }
 table.ledger td { font-weight: 650; }
+
+/* khutba 53: three stages of the self */
+ol.nafs { list-style: none; padding: 0; margin: 0.75rem 0 1.25rem; display: grid; gap: 0; }
+ol.nafs li { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-right: 3px solid var(--accent); border-radius: 0.6rem; padding: 0.8rem 1rem 0.75rem; }
+ol.nafs li + li { margin-top: 1.6rem; position: relative; }
+ol.nafs li + li::before { content: "\2193"; position: absolute; top: -1.45rem; left: 50%; transform: translateX(-50%); color: var(--cue); font: 600 1rem/1 var(--f-mono); }
+ol.nafs .step { font: 600 0.6rem/1.3 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cue); }
+ol.nafs .ar { font-size: 1.3rem; line-height: 1.8; margin: 0.3rem 0 0.2rem; }
+ol.nafs .name { font-family: var(--f-serif); font-weight: 650; font-size: 1.05rem; margin: 0; }
+ol.nafs .what { font-size: 0.88rem; color: var(--ink-soft); margin: 0.15rem 0 0; }
+ol.nafs .cite { margin-top: 0.4rem; }
+ol.nafs li.here { border: 2px solid var(--accent); border-right-width: 4px; }
+ol.nafs li.here .step { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -415,7 +428,7 @@ table.ledger td { font-weight: 650; }
 <div class="masthead">
   <div class="kicker">53 Khutba &middot; Draft 1</div>
   <h1>Four questions before the new year</h1>
-  <div class="updated">Last updated: 2026-12-18 12:57 EST</div>
+  <div class="updated">Last updated: 2026-12-18 12:59 EST</div>
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
@@ -541,11 +554,33 @@ table.ledger td { font-weight: 650; }
   <h2><span class="n">3</span><span>What if I don't like my answers?</span></h2>
   <ul>
     <li>Some of us will look at those four questions and feel that same tightness in the stomach.</li>
-    <li>That discomfort has a name in the Qur'an: <span class="term"><span class="ar-inline" lang="ar">النَّفْسُ اللَّوَّامَة</span> <em>an-nafs al-lawwamah</em></span>, the self that blames itself.
-      <ul>
-        <li>It's your conscience working. It's a sign of faith, not a sign you're hopeless.</li>
-      </ul>
+    <li>That discomfort has a name in the Qur'an: <span class="term"><span class="ar-inline" lang="ar">النَّفْسُ اللَّوَّامَة</span> <em>an-nafs al-lawwamah</em></span>, the self that blames itself.</li>
+    <li>The scholars describe three stages of the self:</li>
+  </ul>
+  <ol class="nafs">
+    <li>
+      <div class="step">Stage 1 &middot; Asleep</div>
+      <p class="ar" lang="ar">إِنَّ النَّفْسَ لَأَمَّارَةٌ بِالسُّوءِ إِلَّا مَا رَحِمَ رَبِّي</p>
+      <p class="name">The self that pushes toward evil</p>
+      <p class="what">&ldquo;The self keeps urging toward evil, except where my Lord shows mercy.&rdquo; It wants, and it doesn't look back.</p>
+      <a class="cite" href="https://quran.com/12/53" target="_blank" rel="noopener">Yusuf 12:53 &middot; an-nafs al-ammarah bis-su&rsquo;</a>
     </li>
+    <li class="here">
+      <div class="step">Stage 2 &middot; Awake &middot; the four questions put us here</div>
+      <p class="ar" lang="ar">وَلَا أُقْسِمُ بِالنَّفْسِ اللَّوَّامَةِ</p>
+      <p class="name">The self that blames itself</p>
+      <p class="what">&ldquo;And I swear by the self-reproaching soul.&rdquo; Allah swears by it. It's your conscience working... a sign you're awake, not the finish line.</p>
+      <a class="cite" href="https://quran.com/75/2" target="_blank" rel="noopener">Al-Qiyamah 75:2 &middot; an-nafs al-lawwamah</a>
+    </li>
+    <li>
+      <div class="step">Stage 3 &middot; At peace</div>
+      <p class="ar" lang="ar">يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً</p>
+      <p class="name">The self at peace</p>
+      <p class="what">&ldquo;O soul at peace, return to your Lord, well-pleased and pleasing to Him.&rdquo; That's where we're headed.</p>
+      <a class="cite" href="https://quran.com/89/27-28" target="_blank" rel="noopener">Al-Fajr 89:27-28 &middot; an-nafs al-mutma&rsquo;innah</a>
+    </li>
+  </ol>
+  <ul>
     <li>But shame that <strong>paralyzes</strong> you? That isn't from Allah.
       <ul>
         <li>Shaytan wants you to think change is impossible, so you stop trying.</li>
@@ -711,6 +746,7 @@ table.ledger td { font-weight: 650; }
     <li><strong>Attributed, not independently verified:</strong> the &ldquo;priority&rdquo; history is Greg McKeown's claim in <em>Essentialism</em> (ch. 1); not checked against the OED.</li>
     <li>Carried from khutba 47, fixed: &ldquo;israf&rdquo; (it means excess) dropped; the Ramadan hadith cited to Bukhari 38, not Ibn Majah; &ldquo;Ya Mudil&rdquo; dua dropped.</li>
     <li>Tirmidhi 2499: at-Tirmidhi called it <em>gharib</em> (single chain via Ali ibn Mas&rsquo;adah); graded hasan by al-Albani, chain &ldquo;strong&rdquo; per Ibn Hajar (Bulugh al-Maram). Arabic checked against the Tirmidhi text. <em>Khatta&rsquo;</em> and <em>tawwabun</em> are intensive forms: errs often, repents often.</li>
+    <li>Three stages of the self: a scholarly framework built from 12:53, 75:2 and 89:27-28, not a single text. Arabic checked against the KSU / quran.com text. Some early scholars (e.g. al-Hasan, per at-Tabari) read 75:2 as &ldquo;I do not swear&rdquo;; at-Tabari prefers &ldquo;I swear&rdquo;.</li>
     <li>Ibn Majah 4105 is paraphrased (no quotation marks); graded sahih by al-Albani. Umar's statement is a Companion statement, not hadith.</li>
     <li>Ramadan 1448 expected around Feb 8, 2027 (moon sighting); &ldquo;about seven weeks&rdquo;.</li>
     <li>Arabic of 59:18 and 39:53 checked word for word against quran.com page text (api.quran.com blocked here); Tirmidhi 2417 Arabic checked against HadeethEnc.</li>
