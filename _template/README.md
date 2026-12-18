@@ -12,7 +12,7 @@ Copy this folder to `<NN>/` for a new khutba (NN = highest existing number + 1).
 ## Look and feel (standard since khutba 15, 2026-11-27)
 
 - Ritual dividers (`First khutba · Opening/Conclusion`, `Second khutba · Opening/Conclusion`, `Concluding duas`) use `div.ritual.marker`: the same dashed box as the jalsa. Keep the `marker` class on all five.
-- In the Sections menu, the `First khutba` / `Second khutba` group entries and the `Concluding duas` entry (`a.duas-link`) use the dashed marker style. The jalsa has no menu entry, and menu lines are tightly spaced (Omar, 2026-12-18).
+- In the Sections menu, the `First khutba` / `Second khutba` group entries and the `Concluding duas` entry (`a.duas-link`) use the dashed marker style. The jalsa has no menu entry, the khutba group entries carry no "Opening" label, and menu lines are tightly spaced (Omar, 2026-12-18).
 - Content sections are a chain of question headings that tell the story on their own (khutba 15: what, why, how in general, how day to day, what this week).
 
 This folder is not precached and not linked from the index.

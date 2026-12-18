@@ -8,7 +8,7 @@ A. Every Qur'an and hadith citation is a block with
   2. the English       (p.quote-en or p.en)
   3. a citation link   (a.cite, not a.cite.inline, opening in a new tab)
 inside one container: div.passage, or a card in ol.nafs.
-B. The Sections menu has no Jalsa entry, a dashed Concluding duas entry
+B. The Sections menu has no Jalsa entry, no 'Opening' label, a dashed Concluding duas entry
 (a.duas-link) and the tight spacing from _template/.
 
 Usage:
@@ -172,6 +172,8 @@ def lint(path):
                 errors.append(f"{label(a)}  Sections menu must not list the Jalsa")
         if not any(a.tag == "a" and "duas-link" in a.cls for a in nav.walk()):
             errors.append(f"{path}  Sections menu: Concluding duas entry needs class duas-link")
+    if 'content: "Opening' in src:
+        errors.append(f"{path}  Sections menu: remove the 'Opening' label on the khutba group entries")
     if ".jump li { margin: 0; }" not in src:
         errors.append(f"{path}  Sections menu spacing: copy the jump-menu CSS block from _template/")
 
