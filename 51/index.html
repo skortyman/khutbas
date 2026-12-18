@@ -293,6 +293,13 @@ a.cite:hover { color: var(--accent); }
 }
 .emph ul { margin-bottom: 0; }
 
+.ritual.marker {
+  display: block; margin-block: 3rem 1.5rem;
+  border: 2px dashed var(--cue); border-radius: 0.8rem;
+  padding: 1.1rem 1rem; text-align: center; background: var(--surface);
+  font: 700 1rem/1.2 var(--f-mono); letter-spacing: 0.2em; text-transform: uppercase; color: var(--cue);
+}
+.ritual.marker::before, .ritual.marker::after { content: none; }
 .jalsa {
   margin-block: 3rem;
   border: 2px dashed var(--cue); border-radius: 0.8rem;
@@ -395,7 +402,7 @@ details.parking ul { margin-top: 0.75rem; }
 </div>
 
 <!-- ======================= FIRST KHUTBA ======================= -->
-<div class="ritual" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
+<div class="ritual marker" id="k1" data-label="First khutba &middot; Opening">First khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَن يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَن يُضْلِلْ فَلَا هَادِيَ لَهُ وَأَشْهَدُ أَن لَّا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
@@ -499,7 +506,7 @@ details.parking ul { margin-top: 0.75rem; }
   </div>
 </section>
 
-<div class="ritual" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="First khutba &middot; Conclusion">First khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">أَقُولُ قَوْلِي هَٰذَا وَأَسْتَغْفِرُ اللَّهَ لِي وَلَكُمْ وَلِسَائِرِ الْمُسْلِمِينَ فَاسْتَغْفِرُوهُ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ</p>
@@ -513,7 +520,7 @@ details.parking ul { margin-top: 0.75rem; }
 </div>
 
 <!-- ======================= SECOND KHUTBA ======================= -->
-<div class="ritual" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
+<div class="ritual marker" id="k2" data-label="Second khutba &middot; Opening">Second khutba &middot; Opening</div>
 
 <div class="passage">
   <p class="ar" lang="ar">بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ رَسُولِ اللَّهِ صَلَّىٰ اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
@@ -586,7 +593,7 @@ details.parking ul { margin-top: 0.75rem; }
   <p><strong>So this week, go work your orchard... with ihsan.</strong></p>
 </section>
 
-<div class="ritual" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
+<div class="ritual marker" data-label="Second khutba &middot; Conclusion">Second khutba &middot; Conclusion</div>
 
 <div class="passage">
   <p class="ar" lang="ar">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
@@ -602,7 +609,7 @@ details.parking ul { margin-top: 0.75rem; }
 </div>
 
 <section id="duas" data-label="Concluding duas">
-  <div class="ritual">Concluding duas</div>
+  <div class="ritual marker">Concluding duas</div>
   <ul class="duas">
     <li>Ya Allah, <span class="name">Ya ‘Alim</span>, give us knowledge that benefits our families and communities, and protect us from knowledge that doesn’t.</li>
     <li>Ya Allah, <span class="name">Ya Hakim</span>, give us the wisdom to tell truth from falsehood in an age of fakes.</li>

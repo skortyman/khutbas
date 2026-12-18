@@ -8,7 +8,8 @@ A. Every Qur'an and hadith citation is a block with
   2. the English       (p.quote-en or p.en)
   3. a citation link   (a.cite, not a.cite.inline, opening in a new tab)
 inside one container: div.passage, or a card in ol.nafs.
-B. The Sections menu has no Jalsa entry, no 'Opening' label, a dashed Concluding duas entry
+B. Five dashed ritual dividers; the opening ayah first (warning).
+C. The Sections menu has no Jalsa entry, no 'Opening' label, a dashed Concluding duas entry
 (a.duas-link) and the tight spacing from _template/.
 
 Usage:
@@ -176,6 +177,19 @@ def lint(path):
         errors.append(f"{path}  Sections menu: remove the 'Opening' label on the khutba group entries")
     if ".jump li { margin: 0; }" not in src:
         errors.append(f"{path}  Sections menu spacing: copy the jump-menu CSS block from _template/")
+
+    # 6. look and feel (standard since khutba 15): five dashed ritual dividers
+    markers = [n for n in main.walk() if n.tag == "div" and {"ritual", "marker"} <= n.cls]
+    if len(markers) != 5:
+        errors.append(f"{path}  expected 5 div.ritual.marker dividers (both openings, both conclusions, Concluding duas), found {len(markers)}")
+
+    # 7. the thematic part opens with an ayah (Omar, 2026-11-27): warn, it's content
+    first = next((n for n in main.walk() if n.tag == "section" and "arg" in n.cls), None)
+    if first is not None:
+        kids = [c for c in first.children if c.tag != "h2"]
+        if not kids or not (kids[0].tag == "div" and "passage" in kids[0].cls
+                            and any("quran.com" in (a.attrs.get("href") or "") for a in kids[0].walk() if a.tag == "a")):
+            warns.append(f"{label(first)}  thematic part should open with an ayah block as its first line")
 
     return errors, warns
 
