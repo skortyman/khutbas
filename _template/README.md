@@ -7,6 +7,7 @@ Copy this folder to `<NN>/` for a new khutba (NN = highest existing number + 1).
 3. Add `manifest.webmanifest` (copy from the newest khutba folder, change name, short_name and start_url).
 4. Add the new paths to `PRECACHE` in `/sw.js`, bump `CACHE`, and add a row to the root `index.html`.
 5. Run `python3 tools/khutba_measure.py NN/index.html --thread "<through-line words>"`.
+6. Run `python3 tools/khutba_lint.py NN/index.html` and fix every ERROR before publishing. Every Qur'an verse and hadith must be a `div.passage` with the Arabic (`p.ar`), the English (`p.quote-en` or `p.en`) and an `a.cite` link that opens in a new tab. No `a.cite.inline` for scripture. Run it with no arguments to check every khutba.
 
 ## Look and feel (standard since khutba 15, 2026-11-27)
 
